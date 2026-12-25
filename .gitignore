@@ -1,0 +1,4 @@
+__pycache__/
+.pytest_cache/
+# nacrti ponuda sadrže imena gostiju
+ponude/
