@@ -4,7 +4,7 @@
 
 ### Opis smještaja
 
-Apartman Ines 3 nalazi se u Baški na otoku Krku, 150 metara od plaže. Površine je 48 m² i prima do 4 osobe, a posebno je prikladan za parove, uključujući one koji putuju s kućnim ljubimcem.
+Apartman Ines 3 nalazi se u Baški na otoku Krku, 150 metara od plaže. Površine je 48 m² i prima do 4 osobe, a posebno je prikladan za parove.
 
 Raspored:
 - 1 spavaća soba s bračnim krevetom
@@ -22,7 +22,7 @@ Sadržaji:
 - ručnici i posteljina uključeni, mijenjaju se tjedno
 - pribor za prvu pomoć
 
-Kućni ljubimci: dozvoljen 1 ljubimac na upit, uz doplatu od 20 EUR po noći.
+Kućni ljubimci: nisu dopušteni.
 
 ### Lokacija
 
@@ -47,14 +47,14 @@ U okolici su stara jezgra s kamenim kućama, Jurandvor s Bašćanskom pločom te
 - Pušenje: zabranjeno u objektu, dozvoljeno vani
 - Zabave i događanja: nisu dozvoljeni
 - Noćni mir: 23:00–09:00 i 14:00–17:00
-- Kućni ljubimci: 1 ljubimac na upit, 20 EUR po noći
+- Kućni ljubimci: nisu dopušteni
 - Minimalni boravak van sezone: 4 noći
 
 ## EN
 
 ### Property description
 
-Ines 3 is a 48 m² apartment in Baška on the island of Krk, 150 metres from the beach. It accommodates up to 4 guests and is particularly well suited to couples, including those travelling with a pet.
+Ines 3 is a 48 m² apartment in Baška on the island of Krk, 150 metres from the beach. It accommodates up to 4 guests and is particularly well suited to couples.
 
 Layout:
 - 1 bedroom with a double bed
@@ -72,7 +72,7 @@ Facilities:
 - towels and bed linen included, changed weekly
 - first aid kit
 
-Pets: 1 pet allowed on request, at EUR 20 per night.
+Pets: not allowed.
 
 ### Location
 
@@ -97,14 +97,14 @@ Nearby you will find the old town with its stone houses, Jurandvor with the Baš
 - Smoking: not permitted indoors, permitted outside
 - Parties and events: not allowed
 - Quiet hours: 23:00–09:00 and 14:00–17:00
-- Pets: 1 pet on request, EUR 20 per night
+- Pets: not allowed
 - Minimum stay outside high season: 4 nights
 
 ## DE
 
 ### Beschreibung der Unterkunft
 
-Die Ferienwohnung Ines 3 liegt in Baška auf der Insel Krk, 150 Meter vom Strand entfernt. Sie ist 48 m² groß, bietet Platz für bis zu 4 Personen und eignet sich besonders für Paare – auch mit Haustier.
+Die Ferienwohnung Ines 3 liegt in Baška auf der Insel Krk, 150 Meter vom Strand entfernt. Sie ist 48 m² groß, bietet Platz für bis zu 4 Personen und eignet sich besonders für Paare.
 
 Aufteilung:
 - 1 Schlafzimmer mit Doppelbett
@@ -122,7 +122,7 @@ Ausstattung:
 - Handtücher und Bettwäsche inklusive, wöchentlicher Wechsel
 - Erste-Hilfe-Set
 
-Haustiere: 1 Haustier auf Anfrage erlaubt, Aufpreis 20 EUR pro Nacht.
+Haustiere: nicht erlaubt.
 
 ### Lage
 
@@ -147,14 +147,14 @@ In der Umgebung liegen die Altstadt mit ihren Steinhäusern, Jurandvor mit der T
 - Rauchen: in der Unterkunft nicht gestattet, im Freien erlaubt
 - Partys und Veranstaltungen: nicht gestattet
 - Ruhezeiten: 23:00–09:00 und 14:00–17:00 Uhr
-- Haustiere: 1 Tier auf Anfrage, 20 EUR pro Nacht
+- Haustiere: nicht erlaubt
 - Mindestaufenthalt außerhalb der Hauptsaison: 4 Nächte
 
 ## IT
 
 ### Descrizione della struttura
 
-L'appartamento Ines 3 si trova a Baška, sull'isola di Krk, a 150 metri dalla spiaggia. Ha una superficie di 48 m², ospita fino a 4 persone ed è particolarmente adatto alle coppie, anche in viaggio con un animale domestico.
+L'appartamento Ines 3 si trova a Baška, sull'isola di Krk, a 150 metri dalla spiaggia. Ha una superficie di 48 m², ospita fino a 4 persone ed è particolarmente adatto alle coppie.
 
 Disposizione:
 - 1 camera da letto con letto matrimoniale
@@ -172,7 +172,7 @@ Servizi:
 - asciugamani e biancheria inclusi, cambio settimanale
 - kit di pronto soccorso
 
-Animali: ammesso 1 animale su richiesta, con supplemento di 20 EUR a notte.
+Animali: non ammessi.
 
 ### Posizione
 
@@ -197,5 +197,5 @@ Nei dintorni si trovano il centro storico con le case in pietra, Jurandvor con l
 - Fumo: vietato all'interno, consentito all'esterno
 - Feste ed eventi: non ammessi
 - Orari di silenzio: 23:00–09:00 e 14:00–17:00
-- Animali: 1 animale su richiesta, 20 EUR a notte
+- Animali: non ammessi
 - Soggiorno minimo fuori stagione: 4 notti

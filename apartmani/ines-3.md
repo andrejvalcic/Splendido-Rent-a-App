@@ -14,9 +14,9 @@ Izvor: https://splendido.hr/hr/accommodation/ines-3-cozy-pet-friendly-apartment-
 - **Pogled:** na grad
 - **Udaljenost od plaže:** 150 m
 - **Ostalo u blizini:** restoran 50 m, ljekarna 200 m
-- **Kućni ljubimci:** da, 1 ljubimac, na upit, 20 EUR/noć
+- **Kućni ljubimci:** NE. Nisu dopušteni ni u jednom Ines ni Adela apartmanu (potvrdio Andrej 29.12.2026.; isto stoji u MyRentu). Stariji tekst na splendido.hr („pet-friendly“, 20 EUR/noć) je zastario
 - **Pravila:** zabranjeno pušenje u objektu (dozvoljeno vani), nema zabava ni događaja, noćni mir 23–09 i 14–17
 - **Prijava / odjava:** prijava 15:00–19:00, odjava do 10:00; kasna prijava nakon 21:00 uz naknadu 30 EUR, najkasnije u 00:00
 - **Minimalni boravak:** 4 noći (van sezone, 2026.)
 - **Platforme:** splendido.hr, Airbnb, Booking.com
-- **Napomene za ton:** mirna lokacija, par koji putuje sa psom, blizu Vele plaže; izbjegavati "apartman iz snova" i slične fraze iz postojećeg opisa
+- **Napomene za ton:** mirna lokacija, blizu Vele plaže; izbjegavati "apartman iz snova" i slične fraze iz postojećeg opisa

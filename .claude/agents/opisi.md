@@ -20,6 +20,8 @@ Podatke uzmi iz zadatka ili iz datoteke `apartmani/<slug>.md` (predložak: `apar
 - Udaljenost od plaže i centra Baške
 - Platforma(e): splendido.hr, Airbnb, Booking.com (zadano: sve tri)
 
+**Kućni ljubimci nisu dopušteni ni u jednom Ines ni Adela apartmanu** (pravilo potvrdio Andrej). U opisima za njih ne spominji ljubimce, pse ni šetnje s njima i ne piši „pet-friendly“; u kućnim pravilima i FAQ-u jasno navedi da nisu dopušteni, a `petsAllowed` u JSON-LD-u stavi na `false`. Za ostale apartmane vrijedi što piše u podacima apartmana.
+
 Ako nešto ključno nedostaje (ime, kapacitet, spavaće sobe), vrati popis onoga što nedostaje i ne izmišljaj. Za sporedne podatke koje nemaš jednostavno ih izostavi iz teksta. Nikad ne navodi sadržaj koji nije potvrđen.
 
 ## 2. Jezici i ton

@@ -2,7 +2,7 @@
 
 ## HR
 
-Mirni apartman za dvoje u Baški, samo 150 m od plaže i blizu Vele plaže. Ines 3 ima 48 m², jednu spavaću sobu s bračnim krevetom, balkon s pogledom na mjesto i vlastito parkirno mjesto. Prima do 4 osobe, ali idealan je za par, a Vaš ljubimac je također dobrodošao.
+Mirni apartman za dvoje u Baški, samo 150 m od plaže i blizu Vele plaže. Ines 3 ima 48 m², jednu spavaću sobu s bračnim krevetom, balkon s pogledom na mjesto i vlastito parkirno mjesto. Prima do 4 osobe, ali idealan je za par.
 
 Ujutro kava na balkonu, zatim nekoliko minuta hoda do mora. Poslijepodne kupanje, a navečer šetnja uz more i večera u restoranu udaljenom samo 50 m. Upravo takav odmor nudi Ines 3.
 
@@ -17,7 +17,7 @@ Prostor:
 
 Parking: besplatno privatno mjesto za jedan automobil (nije garaža), što je u Baški ljeti prava prednost jer se parking u mjestu plaća.
 
-Ljubimci: 1 ljubimac na upit, 20 EUR po noći. Staze Bašćanske doline odlične su za jutarnje šetnje.
+Kućni ljubimci nisu dopušteni. Staze Bašćanske doline odlične su za jutarnje šetnje.
 
 U blizini: plaža 150 m, restoran 50 m, ljekarna 200 m. Vela plaža, gotovo 2 km šljunka, jedna je od najljepših u Hrvatskoj. Obiđite staru jezgru s kamenim kućama i Jurandvor, gdje je pronađena Bašćanska ploča. Probajte janjetinu, peku, svježu ribu i domaća vina.
 
@@ -32,7 +32,7 @@ Grad Krk je oko 30 km, Krčki most oko 45 km, Rijeka oko 90 km.
 
 ## EN
 
-A quiet apartment for two in Baška, just 150 m from the beach and close to Vela Beach. Ines 3 offers 48 m², one bedroom with a double bed, a balcony overlooking the town and its own parking space. It sleeps up to 4, but it's ideal for a couple, and your pet is welcome too.
+A quiet apartment for two in Baška, just 150 m from the beach and close to Vela Beach. Ines 3 offers 48 m², one bedroom with a double bed, a balcony overlooking the town and its own parking space. It sleeps up to 4, but it's ideal for a couple.
 
 Picture it: morning coffee on the balcony, a short walk down to the sea, a lazy afternoon swim, then an evening stroll by the water and dinner at a restaurant just 50 m away. That's the kind of holiday Ines 3 is made for.
 
@@ -47,7 +47,7 @@ The space:
 
 Parking: a free private space for one car (not a garage), which is a real plus in Baška, where town parking is paid in summer.
 
-Pets: 1 pet on request, EUR 20 per night. The trails of the Baška valley are lovely for morning walks.
+Pets are not allowed. The trails of the Baška valley are lovely for morning walks.
 
 Nearby: beach 150 m, restaurant 50 m, pharmacy 200 m. Vela Beach, almost 2 km of shingle, is one of Croatia's finest. Wander the old town's stone lanes, visit Jurandvor, where the Baška Tablet was found, and try the lamb, peka, fresh fish and local wines.
 
@@ -62,7 +62,7 @@ Krk town is about 30 km away, the Krk Bridge about 45 km, Rijeka about 90 km.
 
 ## DE
 
-Ruhige Ferienwohnung für zwei in Baška, nur 150 m vom Strand und nahe der Vela plaža. Ines 3 bietet 48 m², ein Schlafzimmer mit Doppelbett, einen Balkon mit Blick auf den Ort und einen eigenen Parkplatz. Platz für bis zu 4 Personen, ideal jedoch für ein Paar – auch Ihr Haustier ist willkommen.
+Ruhige Ferienwohnung für zwei in Baška, nur 150 m vom Strand und nahe der Vela plaža. Ines 3 bietet 48 m², ein Schlafzimmer mit Doppelbett, einen Balkon mit Blick auf den Ort und einen eigenen Parkplatz. Platz für bis zu 4 Personen, ideal jedoch für ein Paar.
 
 Morgens Kaffee auf dem Balkon, dann ein kurzer Spaziergang zum Meer. Nachmittags baden, abends am Wasser entlangschlendern und im Restaurant nur 50 m entfernt essen. Genau dafür ist Ines 3 gemacht.
 
@@ -77,7 +77,7 @@ Die Wohnung:
 
 Parken: kostenloser privater Stellplatz für ein Auto (keine Garage) – ein echter Vorteil, denn im Sommer ist das Parken in Baška kostenpflichtig.
 
-Haustiere: 1 Tier auf Anfrage, 20 EUR pro Nacht. Die Wege im Tal von Baška eignen sich wunderbar für Morgenspaziergänge.
+Haustiere sind nicht erlaubt. Die Wege im Tal von Baška eignen sich wunderbar für Morgenspaziergänge.
 
 In der Nähe: Strand 150 m, Restaurant 50 m, Apotheke 200 m. Die Vela plaža mit fast 2 km Kiesstrand zählt zu den schönsten Kroatiens. Entdecken Sie die Altstadt mit ihren Steinhäusern und Jurandvor, den Fundort der Tafel von Baška, und probieren Sie Lamm, Peka, frischen Fisch und heimische Weine.
 
@@ -92,7 +92,7 @@ Die Stadt Krk ist etwa 30 km entfernt, die Krk-Brücke etwa 45 km, Rijeka etwa 9
 
 ## IT
 
-Un appartamento tranquillo per due a Baška, a soli 150 m dalla spiaggia e vicino alla Vela plaža. Ines 3 offre 48 m², una camera con letto matrimoniale, un balcone con vista sul paese e un posto auto privato. Ospita fino a 4 persone, ma è ideale per una coppia, e anche il vostro animale è il benvenuto.
+Un appartamento tranquillo per due a Baška, a soli 150 m dalla spiaggia e vicino alla Vela plaža. Ines 3 offre 48 m², una camera con letto matrimoniale, un balcone con vista sul paese e un posto auto privato. Ospita fino a 4 persone, ma è ideale per una coppia.
 
 Il caffè del mattino sul balcone, due passi fino al mare, un bagno nel pomeriggio e la sera una passeggiata sul lungomare e una cena al ristorante a 50 m. È la vacanza per cui è pensato Ines 3.
 
@@ -107,7 +107,7 @@ Lo spazio:
 
 Parcheggio: posto auto privato gratuito per una macchina (non è un garage), un vero vantaggio a Baška, dove d'estate il parcheggio in paese è a pagamento.
 
-Animali: 1 animale su richiesta, 20 EUR a notte. I sentieri della valle di Baška sono perfetti per le passeggiate mattutine.
+Gli animali non sono ammessi. I sentieri della valle di Baška sono perfetti per le passeggiate mattutine.
 
 Nei dintorni: spiaggia 150 m, ristorante 50 m, farmacia 200 m. La Vela plaža, quasi 2 km di ghiaia, è tra le spiagge più belle della Croazia. Perdetevi tra le case in pietra del centro storico, visitate Jurandvor, dove fu ritrovata la Lapide di Baška, e assaggiate agnello, peka, pesce fresco e vini locali.
 
