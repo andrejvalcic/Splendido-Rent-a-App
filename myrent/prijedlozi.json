@@ -1,0 +1,4113 @@
+[
+ {
+  "row": 2,
+  "myrent_id": "22996",
+  "naziv": "Antica (Magašić) A2",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Antica (Magašić) A2",
+   "O": "mjesto",
+   "P": "500",
+   "R": "500",
+   "AI": "44.97266935298424",
+   "AJ": "14.748330186599798"
+  },
+  "apartmani_fill": {
+   "P": "40"
+  },
+  "conflicts": [
+   {
+    "field": "Kapacitet",
+    "baza": "2+2 (G+H=4)",
+    "myrent": "guests_max 3 (optimal 2)",
+    "napomena": "MyRent max 3 gosta, baza 4"
+   },
+   {
+    "field": "Terasa_balkon",
+    "baza": "balkon",
+    "myrent": "Balkon + Terasa / paluba / terasa",
+    "napomena": "MyRent ima oba amenityja; vjerojatno samo balkon"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Pogled iz amenity 'Pogled na grad'. Udaljenost centar iz 'City center'. get_property_descriptions s language=hr vratio Not Found, dohvaćeno bez filtra.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 3,
+  "myrent_id": "22997",
+  "naziv": "Antica (Magašić) A4",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Antica (Magašić) A4",
+   "P": "500",
+   "R": "500",
+   "AI": "44.97266935298424",
+   "AJ": "14.748330186599798"
+  },
+  "apartmani_fill": {
+   "P": "65"
+  },
+  "conflicts": [
+   {
+    "field": "Kapacitet",
+    "baza": "4+2 (G+H=6)",
+    "myrent": "guests_max 5 (optimal 4)",
+    "napomena": "MyRent max 5 gostiju, baza 6"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 4,
+  "myrent_id": "42080",
+  "naziv": "Martineti",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Martineti",
+   "P": "550",
+   "R": "550",
+   "X": "ne",
+   "AI": "44.972611",
+   "AJ": "14.747151"
+  },
+  "apartmani_fill": {
+   "O": "prizemlje",
+   "P": "35"
+  },
+  "conflicts": [
+   {
+    "field": "Kapacitet",
+    "baza": "2+1 (G+H=3)",
+    "myrent": "guests_max 2",
+    "napomena": "MyRent max 2 gosta, baza 3 (i Apartmani L/M 2+1)"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "X=ne iz HR opisa ('kućni ljubimci nisu dozvoljeni'); pets amenity ne postoji. Kat=prizemlje iz HR naslova ('apartman u prizemlju s terasom i grillom'). Nema View amenityja.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 5,
+  "myrent_id": "22822",
+  "naziv": "Kate",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Kate",
+   "O": "more",
+   "P": "200",
+   "R": "50",
+   "AI": "44.970951560833186",
+   "AJ": "14.758688450604087"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "P": "30"
+  },
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "na upit",
+    "myrent": "amenities: 'Kućni ljubimci dozvoljeni' + 'Kućni ljubimci prihvaćeni na zahtjev' + 'Kućni ljubimci na upit' + 'Naknada za kućne ljubimce'; HR opis: 'pogodan za kućne ljubimce (točnije do jednog)'",
+    "napomena": "Baza 'na upit' se slaže s dijelom amenityja; MyRent proturječan (dozvoljeni vs na upit)."
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "O=more iz View amenityja 'Bay view' (pogled na zaljev) - provjeriti. N=1 iz profile.bedrooms iako je tip Studio (MyRent ima sobu 'Bedroom: 1'). Opis: stara gradska jezgra, pješačka zona, privatni parking 1 km od apartmana.",
+  "vrsta": "Studio"
+ },
+ {
+  "row": 6,
+  "myrent_id": "25877",
+  "naziv": "Beach Holiday Baska 1",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Beach Holiday Baska 1",
+   "P": "20",
+   "R": "1000",
+   "AI": "44.96175002579084",
+   "AJ": "14.746817346137336"
+  },
+  "apartmani_fill": {
+   "P": "25"
+  },
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "Pogled=more",
+    "myrent": "View amenities: Pogled na more, Bay view, Pogled na plažu, Planinski pogled, Pogled na grad; HR opis: 'pruža pogled na more' ali i 'Iako apartman nema prozor'",
+    "napomena": "Opis proturječan: pogled na more vs nema prozor. Amenity 'Window that opens' također postoji."
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Parking odmah ispred apartmana (opis).",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 7,
+  "myrent_id": "26814",
+  "naziv": "Beach Holiday Baska 2",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Beach Holiday Baska 2",
+   "P": "20",
+   "R": "1000",
+   "AI": "44.96175002579084",
+   "AJ": "14.746817346137336"
+  },
+  "apartmani_fill": {
+   "P": "25"
+  },
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "Pogled=more",
+    "myrent": "View amenities: Pogled na more, Bay view, Pogled na plažu, Planinski, Grad; HR opis: 'pruža pogled na more' ali i 'Iako apartman nema prozor'",
+    "napomena": "Opis proturječan: pogled na more vs nema prozor."
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "amenity_ids identični kao 25877 (BHB 1) pa amenities nisu ponovno dohvaćani (rate limit). Parking ispred apartmana.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 8,
+  "myrent_id": "26841",
+  "naziv": "Beach Holiday Baska 3",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Beach Holiday Baska 3",
+   "P": "20",
+   "R": "1000",
+   "AI": "44.96175002579084",
+   "AJ": "14.746817346137336"
+  },
+  "apartmani_fill": {},
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "amenity_ids identični kao 25877 pa amenities nisu ponovno dohvaćani. Opis: dvoetažni apartman (soba na prvoj etaži bez prozora + soba u potkrovlju, strme stepenice, nije za malu djecu); Kat nije predložen jer 'prva etaža' nije jednoznačna. Parking 50 m, rezerviran.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 9,
+  "myrent_id": "26842",
+  "naziv": "Beach Holiday Baska 4",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Beach Holiday Baska 4",
+   "P": "20",
+   "R": "1000",
+   "AI": "44.96175002579084",
+   "AJ": "14.746817346137336"
+  },
+  "apartmani_fill": {},
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "amenity_ids identični kao 25877 pa amenities nisu ponovno dohvaćani. Opis isti kao BHB 3: dvoetažni (prva etaža + potkrovlje, strme stepenice); Kat nije predložen. Parking 50 m, rezerviran. UPOZORENJE: HR opis u MyRentu je djelomično besmislen strojni prijevod (npr. 'ali ne znam što da radim', 'Stavite ruku u stranu od terase/balkona...', 'Na 50. katu stana... cijenu za trotočkaš') - treba ga ponovno prevesti s EN.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 10,
+  "myrent_id": "41679",
+  "naziv": "Darja",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Darja",
+   "P": "30",
+   "R": "900",
+   "S": "1",
+   "AI": "44.961612",
+   "AJ": "14.746545"
+  },
+  "apartmani_fill": {
+   "P": "45"
+  },
+  "conflicts": [
+   {
+    "field": "Pogled",
+    "baza": "planine",
+    "myrent": "View: Bay view, Pogled na plažu, Planinski pogled",
+    "napomena": "MyRent navodi i pogled na plažu/zaljev (more?); baza kaže planine - provjeriti."
+   },
+   {
+    "field": "Kucni_ljubimci",
+    "baza": "na upit",
+    "myrent": "amenities: dozvoljeni + na zahtjev + na upit + naknada; HR opis: 'Kućni ljubimci su dozvoljeni u apartmanu, do 1 ljubimac'",
+    "napomena": "Opis i amenity 'dozvoljeni' kažu da, baza na upit; MyRent i interno proturječan."
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Kat prizemlje potvrđen (opis + amenity Prizemlje). Plaža 30 m (Pebble Beach).",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 11,
+  "myrent_id": "41676",
+  "naziv": "Davorin 1",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Davorin 1",
+   "P": "30",
+   "R": "900",
+   "S": "1",
+   "AI": "44.961612",
+   "AJ": "14.746545"
+  },
+  "apartmani_fill": {
+   "P": "45"
+  },
+  "conflicts": [
+   {
+    "field": "Kucni_ljubimci",
+    "baza": "na upit",
+    "myrent": "amenities: dozvoljeni + na zahtjev + na upit + naknada; HR opis: 'kućni ljubimci dobrodošli, dopuštamo najviše jednog ljubimca'",
+    "napomena": "Opis kaže dozvoljeni (max 1), baza na upit; MyRent interno proturječan."
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Amenities nisu posebno dohvaćani: amenity_ids = Darja (41679) bez 'Prizemlje' + 'Pogled na more' (711); sva imena poznata iz Darja poziva. Kat 1 potvrđen opisom ('na prvom katu'). Pogled more potvrđen.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 12,
+  "myrent_id": "41678",
+  "naziv": "Davorin 2",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Davorin 2",
+   "P": "30",
+   "R": "900",
+   "AI": "44.961612",
+   "AJ": "14.746545"
+  },
+  "apartmani_fill": {
+   "P": "45"
+  },
+  "conflicts": [
+   {
+    "field": "Pogled",
+    "baza": "planine",
+    "myrent": "View: Bay view, Pogled na plažu, Garden view, Planinski pogled",
+    "napomena": "MyRent navodi i pogled na plažu/zaljev; baza planine - provjeriti."
+   },
+   {
+    "field": "Kucni_ljubimci",
+    "baza": "na upit",
+    "myrent": "amenities: dozvoljeni + na zahtjev + na upit + naknada; HR opis: 'Više smo nego sretni što možemo ugostiti 1 ljubimca'",
+    "napomena": "Opis kaže dozvoljeni (1), baza na upit; MyRent interno proturječan."
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Kat (1) nije spomenut u opisu.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 13,
+  "myrent_id": "42023",
+  "naziv": "Maya Lorena 1&2",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Maya Lorena 1&2",
+   "AI": "44.971",
+   "AJ": "14.750154"
+  },
+  "apartmani_fill": {},
+  "conflicts": [
+   {
+    "field": "Kapacitet",
+    "baza": "2+2 (G+H=4)",
+    "myrent": "guests_max 6 (optimal 4)",
+    "napomena": "MyRent max 6, baza 4"
+   },
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "profile guests_max 6; HR opis: 'Mogu primiti do 8 gostiju' i 'udobno spavanje do 6 osoba'",
+    "napomena": "Opis navodi i 8 i 6 gostiju."
+   },
+   {
+    "field": "Udaljenost_plaza_m",
+    "baza": "300",
+    "myrent": "330",
+    "napomena": "Mala razlika; opis kaže 300 m."
+   },
+   {
+    "field": "Udaljenost_centar_m",
+    "baza": "300",
+    "myrent": "250 (City center)",
+    "napomena": "Mala razlika; opis kaže 300 m."
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Kombinirana jedinica (prizemlje + suteren, 2x40 m2) - Kat nije predložen jer je dvoetažno. Nema View amenityja. Profil ima amenity 'Prizemlje'.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 14,
+  "myrent_id": "42024",
+  "naziv": "Maya Lorena Groundfloor",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Maya Lorena Groundfloor",
+   "P": "330",
+   "R": "250",
+   "AI": "44.971",
+   "AJ": "14.750154"
+  },
+  "apartmani_fill": {
+   "P": "40"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "HR naslov u MyRentu je 'Maya Lorena Prizemlje' (profile.name = Maya Lorena Groundfloor). HR opis završava nedovršenom rečenicom ('...dugo nakon što...'). Nema View amenityja.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 15,
+  "myrent_id": "42025",
+  "naziv": "Maya Lorena Souterrain",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Maya Lorena Souterrain",
+   "AI": "44.971",
+   "AJ": "14.750154"
+  },
+  "apartmani_fill": {},
+  "conflicts": [
+   {
+    "field": "Udaljenost_plaza_m",
+    "baza": "300",
+    "myrent": "330",
+    "napomena": "Mala razlika; opis kaže 300 m."
+   },
+   {
+    "field": "Udaljenost_centar_m",
+    "baza": "300",
+    "myrent": "250 (City center)",
+    "napomena": "Mala razlika; opis kaže 300 m."
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Amenities nisu posebno dohvaćani: amenity_ids su podskup od 42024 (bez roštilja, terase, prizemlja). Opis: suteren bez terase, prozori sa svjetlarnikom; Kat suteren potvrđen.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 16,
+  "myrent_id": "42066",
+  "naziv": "Adela 1",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Adela 1",
+   "P": "150",
+   "R": "150",
+   "AI": "44.971144",
+   "AJ": "14.7545155"
+  },
+  "apartmani_fill": {
+   "P": "60"
+  },
+  "conflicts": [
+   {
+    "field": "Pogled",
+    "baza": "djelomično more",
+    "myrent": "View: 'Pogled na more' + 'Partalni pogled na more'",
+    "napomena": "Po pravilu jači pogled = more; MyRent ima oba - vjerojatno djelomično, provjeriti."
+   },
+   {
+    "field": "Kucni_ljubimci",
+    "baza": "na upit",
+    "myrent": "amenities: 'Kućni ljubimci dozvoljeni' + 'prihvaćeni na zahtjev' + 'Naknada za kućne ljubimce'",
+    "napomena": "Amenities kažu dozvoljeni/na zahtjev."
+   },
+   {
+    "field": "MyRent interno",
+    "baza": "na upit",
+    "myrent": "amenities: ljubimci dozvoljeni/na zahtjev; HR opis: 'Adela 1 nije opremljena za smještaj kućnih ljubimaca'",
+    "napomena": "Opis kaže ne, amenities kažu da - uskladiti MyRent."
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 17,
+  "myrent_id": "42067",
+  "naziv": "Adela 2",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Adela 2",
+   "P": "150",
+   "R": "150",
+   "AI": "44.971144",
+   "AJ": "14.7545155"
+  },
+  "apartmani_fill": {
+   "P": "40"
+  },
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "na upit",
+    "myrent": "amenities: ljubimci dozvoljeni + na zahtjev + na upit + naknada; HR/EN opis: zona bez kućnih ljubimaca",
+    "napomena": "Opis kaže ne, amenities kažu da/na upit - uskladiti MyRent; baza na upit."
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Amenities nisu posebno dohvaćani: amenity_ids = Adela 1 bez pećnice i View amenityja, plus 'Kućni ljubimci na upit' i 'Balcony covered' (imena poznata). Nema View amenityja.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 18,
+  "myrent_id": "42068",
+  "naziv": "Adela 3",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Adela 3",
+   "P": "150",
+   "R": "150",
+   "AI": "44.971144",
+   "AJ": "14.7545155"
+  },
+  "apartmani_fill": {
+   "P": "40"
+  },
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "na upit",
+    "myrent": "amenities: ljubimci dozvoljeni + na zahtjev + na upit + naknada; opis: apartman ne prima kućne ljubimce",
+    "napomena": "Opis kaže ne, amenities kažu da/na upit - uskladiti MyRent; baza na upit."
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "amenity_ids identični kao Adela 2 (42067) pa amenities nisu ponovno dohvaćani. Nema View amenityja.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 19,
+  "myrent_id": "42047",
+  "naziv": "Ines 1",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Ines 1",
+   "O": "mjesto",
+   "P": "150",
+   "R": "150",
+   "AI": "44.9713853",
+   "AJ": "14.7547696"
+  },
+  "apartmani_fill": {
+   "P": "67"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Pogled iz amenityja 'Pogled na grad'.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 20,
+  "myrent_id": "42048",
+  "naziv": "Ines 2",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Ines 2",
+   "O": "mjesto",
+   "P": "150",
+   "R": "150",
+   "AI": "44.9713853",
+   "AJ": "14.7547696"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "P": "36"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Amenities nisu posebno dohvaćani: amenity_ids su podskup od Ines 1 (42047), imena poznata. Pogled iz 'Pogled na grad'. N=1 iz profile.bedrooms iako je tip Studio (soba tipa 'Studio') - provjeriti treba li za studio ostaviti prazno.",
+  "vrsta": "Studio"
+ },
+ {
+  "row": 21,
+  "myrent_id": "42045",
+  "naziv": "Ines 3",
+  "skipped": "neaktivan u MyRentu",
+  "opisi_fill": {},
+  "apartmani_fill": {},
+  "conflicts": [],
+  "opis_hr_spremljen": false,
+  "notes": "Duplikat: isti kod 112-02 i naziv 'Ines 3' kao red 22 (42049, aktivan). 42045 je neaktivan u MyRentu (guests_max 1) - kandidat za brisanje/označavanje u bazi.",
+  "vrsta": ""
+ },
+ {
+  "row": 22,
+  "myrent_id": "42049",
+  "naziv": "Ines 3",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Ines 3",
+   "O": "mjesto",
+   "P": "150",
+   "R": "150",
+   "AI": "44.9713853",
+   "AJ": "14.7547696"
+  },
+  "apartmani_fill": {
+   "P": "48"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "amenity_ids identični kao Ines 1 (42047) pa amenities nisu ponovno dohvaćani. Pogled iz 'Pogled na grad'. MyRent (amenity + opis) kaže ljubimci NISU dopušteni, a URL na splendido.hr glasi '...ines-3-cozy-pet-friendly-apartment...' - web slug proturječi MyRentu i bazi (X=ne). profile: 4 gosta max, 2 kreveta, 1 spavaća, 1 kupaonica, 48 m2 - slaže se s webom.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 23,
+  "myrent_id": "42046",
+  "naziv": "Ines 4",
+  "skipped": "neaktivan u MyRentu",
+  "opisi_fill": {},
+  "apartmani_fill": {},
+  "conflicts": [],
+  "opis_hr_spremljen": false,
+  "notes": "Duplikat (neaktivni) zapis za Ines 4; aktivni je 42050 (red 24).",
+  "vrsta": ""
+ },
+ {
+  "row": 24,
+  "myrent_id": "42050",
+  "naziv": "Ines 4",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Ines 4",
+   "P": "150",
+   "R": "150",
+   "AI": "44.9713853",
+   "AJ": "14.7547696"
+  },
+  "apartmani_fill": {
+   "P": "67"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Pogled: more + grad -> more (podudara). Kapacitet 4+2=6 = guests_max 6. Opis: 1 parkirno mjesto, ljubimci nisu dopušteni (podudara s amenity). Kat nije eksplicitno naveden.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 25,
+  "myrent_id": "42051",
+  "naziv": "Ines 5",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Ines 5",
+   "P": "150",
+   "R": "150",
+   "AI": "44.9713853",
+   "AJ": "14.7547696"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "P": "36"
+  },
+  "conflicts": [
+   {
+    "field": "Kapacitet",
+    "baza": "2+2 (G=2, H=2)",
+    "myrent": "guests_max 1, guests_optimal 1",
+    "napomena": "MyRent kapacitet 1 vjerojatno pogrešan (2 ležaja, naslov 'idealno za parove')"
+   },
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "guests_max 1 i opis 'može primiti jednu osobu' vs naslov 'Idealno za parove', beds 2",
+    "napomena": "Proturječje kapaciteta unutar MyRenta"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Naslov: duplex studio; MyRent ima bedrooms 1 (Bedroom: 1 + dnevni boravak s kuhinjom) - N=1 predložen iz profila, provjeriti za studio. Kat nije eksplicitan.",
+  "vrsta": "Studio"
+ },
+ {
+  "row": 26,
+  "myrent_id": "42052",
+  "naziv": "Ines 6",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Ines 6",
+   "P": "150",
+   "R": "150",
+   "AI": "44.9713853",
+   "AJ": "14.7547696"
+  },
+  "apartmani_fill": {
+   "P": "48"
+  },
+  "conflicts": [
+   {
+    "field": "Kapacitet",
+    "baza": "2+2 = 4 (G=2, H=2)",
+    "myrent": "guests_max 5 (opis: do pet gostiju; Tip 'A2+3')",
+    "napomena": "Baza vjerojatno treba H=3"
+   },
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "Naslov 'duplex studio ... s pogledom na more' vs amenity 'Parcijalni pogled na more' i opis apartmana s 1 spavaćom sobom",
+    "napomena": "Naslov izgleda kopiran od Ines 5"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Pogled djelomično more podudara. Kat nije eksplicitan.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 27,
+  "myrent_id": "42053",
+  "naziv": "Ines Souterrain",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Ines Souterrain",
+   "O": "mjesto",
+   "P": "150",
+   "R": "150",
+   "AI": "44.9713853",
+   "AJ": "14.7547696"
+  },
+  "apartmani_fill": {
+   "P": "67"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Jedini pogled u MyRentu: 'Pogled na grad' -> mjesto. Kat suteren potvrđen opisom. Kapacitet 4+2=6 podudara. HR naslov koristi 'Ines Suteren', profile.name 'Ines Souterrain'.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 28,
+  "myrent_id": "42044",
+  "naziv": "Ines Studio 2",
+  "skipped": "neaktivan u MyRentu",
+  "opisi_fill": {},
+  "apartmani_fill": {},
+  "conflicts": [],
+  "opis_hr_spremljen": false,
+  "notes": "",
+  "vrsta": ""
+ },
+ {
+  "row": 29,
+  "myrent_id": "42242",
+  "naziv": "Lidia",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Lidia",
+   "P": "450",
+   "R": "400",
+   "S": "1",
+   "AI": "44.9727488",
+   "AJ": "14.754494"
+  },
+  "apartmani_fill": {
+   "N": "2",
+   "P": "55"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Nema amenity za kućne ljubimce u MyRentu (X ostaje prazan). Kapacitet 4+0=4 podudara. Kat nije eksplicitan.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 30,
+  "myrent_id": "42056",
+  "naziv": "Ivan A4",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Ivan A4",
+   "P": "250",
+   "R": "200",
+   "AI": "44.9717181",
+   "AJ": "14.7533094"
+  },
+  "apartmani_fill": {
+   "P": "76"
+  },
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "balkon",
+    "myrent": "amenity 'Balkon' + soba 'Balcony', ali HR opis: 'prekrasnu terasu s pogledom na more ... terase s vrtnim namještajem'",
+    "napomena": "Provjeriti je li balkon ili terasa"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Pogledi: more, zaljev, planine, grad -> more (podudara). Kapacitet 4+2=6 podudara. Kat nije eksplicitan.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 31,
+  "myrent_id": "42057",
+  "naziv": "Ivan Studio 1",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Ivan Studio 1",
+   "P": "250",
+   "R": "200",
+   "S": "1",
+   "AI": "44.9717181",
+   "AJ": "14.7533094"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "P": "25"
+  },
+  "conflicts": [
+   {
+    "field": "Kapacitet",
+    "baza": "2+1 = 3 (G=2, H=1)",
+    "myrent": "guests_max 2",
+    "napomena": "MyRent dopušta max 2 gosta; baza ima 1 dodatni ležaj (amenity '2 person sofa' postoji)"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Studio: MyRent bedrooms 1 (jedna prostorija 'Bedroom: 1') - N=1 predložen iz profila, provjeriti. Kat 1 potvrđen opisom ('studio na 1. katu'). Pogledi: more, zaljev, planine, grad -> more (podudara).",
+  "vrsta": "Studio"
+ },
+ {
+  "row": 32,
+  "myrent_id": "42058",
+  "naziv": "Ivan Studio 2",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Ivan Studio 2",
+   "P": "250",
+   "R": "200",
+   "S": "1",
+   "AI": "44.9717181",
+   "AJ": "14.7533094"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "P": "25"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "amenity_ids u profilu identični kao 42057 (Ivan Studio 1) - get_property_amenities preskočen zbog rate-limita MyRenta, korištena lista od 42057. Studio: bedrooms 1 iz profila, provjeriti. Kat 2 potvrđen motom ('na 2. katu'). Kapacitet 2+0 podudara.",
+  "vrsta": "Studio"
+ },
+ {
+  "row": 33,
+  "myrent_id": "42063",
+  "naziv": "Evelin",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Evelin",
+   "P": "100",
+   "R": "50",
+   "AI": "44.9707049",
+   "AJ": "14.7577516"
+  },
+  "apartmani_fill": {
+   "P": "40"
+  },
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "HR opis: 'Ovaj studio apartman' vs 'apartman s jednom spavaćom sobom' na dva kata; također 'do apartmana se ne može doći automobilom, parking ~300 m' vs 'osigurano namjensko parkirno mjesto'",
+    "napomena": "Opis proturječan (studio/apartman, parking uz objekt ili 300 m)"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Nema View amenity -> Pogled ostaje prazan. Nema Pets amenity (opis kaže ljubimci nisu dozvoljeni) -> X nije predložen (izvor po mapiranju je amenity). Opis spominje 'plaža Baška' (generički, ne imenovana plaža) -> Q nije predložen. Apartman na 2 etaže (prizemlje + 1. kat) -> Kat nije predložen. Kupaonice 2 i kapacitet 2+1=3 podudaraju.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 34,
+  "myrent_id": "42246",
+  "naziv": "Oldtown 1",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Oldtown 1",
+   "P": "150",
+   "R": "50",
+   "S": "1",
+   "AI": "44.9709454",
+   "AJ": "14.757895"
+  },
+  "apartmani_fill": {},
+  "conflicts": [
+   {
+    "field": "Kapacitet",
+    "baza": "4+2 = 6 (G=4, H=2)",
+    "myrent": "guests_max 5 (opis: do pet gostiju; Tip 'A4+1')",
+    "napomena": "Baza vjerojatno treba H=1"
+   },
+   {
+    "field": "Povrsina_m2",
+    "baza": "50",
+    "myrent": "profile.size 55",
+    "napomena": "HR opis kaže 'oko 50 m²' - MyRent interno proturječje (profil 55 vs opis 50)"
+   },
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "profile.size 55 vs HR opis 'oko 50 m²'",
+    "napomena": "Uskladiti površinu u MyRentu"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Nema View amenity -> Pogled prazan. Ljubimci dozvoljeni (uz naknadu) = baza 'da'. Roštilj da = baza. Spavace_sobe 2 i Kat prizemlje u bazi; MyRent bedrooms 2 podudara, kat nije u opisu. Parking privatni 150 m od kuće (već u AD).",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 35,
+  "myrent_id": "42247",
+  "naziv": "Oldtown 2",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Oldtown 2",
+   "P": "150",
+   "R": "50",
+   "AI": "44.9709454",
+   "AJ": "14.757895"
+  },
+  "apartmani_fill": {},
+  "conflicts": [
+   {
+    "field": "Kapacitet",
+    "baza": "4+2 = 6 (G=4, H=2)",
+    "myrent": "guests_max 5 (opis: četiri gosta + dodatni ležaj; Tip 'A4+1')",
+    "napomena": "Baza vjerojatno treba H=1"
+   },
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "Moto 's terasom, vrtom' i opis 'zajednička terasa ... u prizemlju' vs nema amenity terase",
+    "napomena": "Terasa je zajednička - T namjerno nije predložen"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Kat 1 potvrđen opisom ('prvi kat'), površina 55 podudara. Nema View ni Pets amenity. Roštilj (zajednički) = baza 'da'.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 36,
+  "myrent_id": "42076",
+  "naziv": "Marin Zarok M1 Studio",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Marin Zarok M1 Studio",
+   "P": "80",
+   "R": "1000",
+   "S": "1",
+   "AI": "44.960945",
+   "AJ": "14.745638"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "P": "35"
+  },
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "HR opis: 'smješten u srcu Baške', 'trgovine ... na nekoliko koraka' vs distances City center/Downtown 1000 m",
+    "napomena": "Opis pretjeruje s centralnošću"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Kat prizemlje potvrđen amenityjem 'Prizemlje'. Nema View ni Pets amenity (opis: ljubimci nisu dopušteni) -> O i X nisu predloženi. Q: profile.name sadrži 'Zarok' (sestrinski M2/M3/M4 u bazi imaju Q=Zarok), ali ime plaže nije eksplicitno -> nije predloženo, razmotriti ručno. Studio: bedrooms 1 iz profila, provjeriti. Kapacitet 2+1=3 podudara.",
+  "vrsta": "Studio"
+ },
+ {
+  "row": 37,
+  "myrent_id": "42077",
+  "naziv": "Marin Zarok M2",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Marin Zarok M2",
+   "R": "1000",
+   "S": "1",
+   "AI": "44.960945",
+   "AJ": "14.745638"
+  },
+  "apartmani_fill": {},
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "Naslov 's terasom uz more' vs nema amenity terase/balkona u MyRentu",
+    "napomena": "T nije predložen; provjeriti ima li terasu"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "get_property_amenities preskočen (rate-limit): amenity_ids iz profila su podskup već dohvaćenih kod 42076 (+757 Dnevna soba, 653/1047 zamrzivač) - nema View, Pets, Balkon/Terasa. Moto eksplicitno imenuje 'plaža Zarok' = baza Q. Kat 1 i 80 m2 potvrđeni opisom. Kapacitet 4+1=5 podudara.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 38,
+  "myrent_id": "42078",
+  "naziv": "Marin Zarok M3",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Marin Zarok M3",
+   "P": "80",
+   "R": "1000",
+   "S": "1",
+   "AI": "44.960945",
+   "AJ": "14.745638"
+  },
+  "apartmani_fill": {},
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "WiFi prazno",
+    "myrent": "HR opis: besplatan Wi-Fi, SAT-TV, privatno parkirno mjesto, mikrovalna, kuhalo; amenities: nema Wifi, TV, privatnog parkinga, mikrovalne ni kuhala (samo 'Besplatno parkiranje')",
+    "napomena": "Dopuniti amenities u MyRentu; W (WiFi) nije predložen jer nema amenity"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "get_property_amenities preskočen (rate-limit): svi amenity_ids iz profila već poznati iz 42076. Kat 2 i 40 m2 potvrđeni opisom; moto imenuje 'plaža Zarok' = baza Q. Kapacitet 2+1=3 podudara.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 39,
+  "myrent_id": "42079",
+  "naziv": "Marin Zarok M4",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Marin Zarok M4",
+   "R": "1000",
+   "S": "1",
+   "AI": "44.960945",
+   "AJ": "14.745638"
+  },
+  "apartmani_fill": {},
+  "conflicts": [
+   {
+    "field": "Kapacitet",
+    "baza": "2+1 = 3 (G=2, H=1)",
+    "myrent": "guests_max 2",
+    "napomena": "HR opis kaže '2 do 3 osobe' s dodatnim ležajem; MyRent max 2"
+   },
+   {
+    "field": "Pogled",
+    "baza": "djelomično more",
+    "myrent": "amenities 'Pogled na more' + 'Parcijalni pogled na more' (po pravilu jači -> more)",
+    "napomena": "MyRent ima oba pogleda; provjeriti"
+   },
+   {
+    "field": "MyRent interno",
+    "baza": "WiFi prazno",
+    "myrent": "guests_max 2 vs opis '2 do 3 osobe'; opis: Wi-Fi, SAT-TV, privatno parkiranje - nema tih amenityja; oba pogleda (more i djelomično)",
+    "napomena": "Uskladiti MyRent"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "get_property_amenities preskočen (rate-limit): svi amenity_ids poznati (711 Pogled na more, 994 Parcijalni pogled, 646 Pećnica, 651 Perilica suđa = baza Z). Kat 2 i 40 m2 potvrđeni opisom; moto imenuje plažu Zarok = baza Q.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 40,
+  "myrent_id": "41650",
+  "naziv": "Villa Marin",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Villa Marin",
+   "P": "1600",
+   "R": "1500",
+   "AI": "44.9769408",
+   "AJ": "14.7350099"
+  },
+  "apartmani_fill": {
+   "P": "136"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Q nije predložen: Vela plaža se u opisu spominje samo kao atrakcija 'nekoliko minuta vožnje', a Beach u MyRentu je 1600 m. Pogled vrt+planine -> planine (podudara). Ljubimci na upit, bazen, roštilj, perilice, oboje (balkon+terasa), 2 kupaonice, kapacitet 6+2=8, 3 spavaće sobe - sve podudara. Sigurnosni polog 400 EUR (info). Kat nije primjenjiv (kuća).",
+  "vrsta": "Vila"
+ },
+ {
+  "row": 41,
+  "myrent_id": "42082",
+  "naziv": "Azzuro",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Azzuro",
+   "P": "200",
+   "R": "200",
+   "AI": "44.96963",
+   "AJ": "14.7508827"
+  },
+  "apartmani_fill": {
+   "P": "55"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "get_property_amenities preskočen (rate-limit): svi amenity_ids poznati (1075 Garden view -> vrt, 803 Prizemlje, terasa, roštilj, perilice) - sve podudara s bazom. Nema Pets amenity (opis: nije pogodan za ljubimce) -> X nije predložen. Kapacitet 4+1=5 podudara.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 42,
+  "myrent_id": "22660",
+  "naziv": "Splendido",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Splendido",
+   "P": "200",
+   "R": "200",
+   "AI": "44.969731928152555",
+   "AJ": "14.750937197560107"
+  },
+  "apartmani_fill": {
+   "P": "70"
+  },
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "balkon",
+    "myrent": "Naslov i moto 'apartman s terasom' vs amenity 'Balkon' (nema terase); amenities također sadrže Jacuzzi, Sauna, Vruća kupelj, Vez za čamac, 'Prvi red do mora' (Beach 200 m)",
+    "napomena": "Očistiti nerealne amenities u MyRentu; T ostaje balkon"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Pogled more+planine+grad -> more (podudara). Nema Pets amenity (opis: ne dopušta ljubimce) -> X nije predložen. Kapacitet 4+2=6, 2 spavaće sobe podudaraju. Opis ne imenuje najbližu plažu (Vela plaža samo u polju vacation_area) -> Q nije predložen.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 43,
+  "myrent_id": "22663",
+  "naziv": "Tinka",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Tinka",
+   "P": "200",
+   "R": "200",
+   "AI": "44.969747109029356",
+   "AJ": "14.750937197560107"
+  },
+  "apartmani_fill": {
+   "P": "77"
+  },
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "more",
+    "myrent": "Naslov/moto 's pogledom na more', ali View amenity samo 'Pogled na grad' (nema Pogled na more)",
+    "napomena": "Dodati Pogled na more u MyRent amenities ako je točno; O ostaje more"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Ljubimci nisu dopušteni (774) = X ne (podudara). Balkon podudara. Kapacitet 2+2=4, 1 spavaća soba + galerija podudara. Q nije predložen (opis ne imenuje najbližu plažu).",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 44,
+  "myrent_id": "42026",
+  "naziv": "Dalibor A4",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Dalibor A4",
+   "R": "200",
+   "AI": "44.97084",
+   "AJ": "14.7494"
+  },
+  "apartmani_fill": {},
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 45,
+  "myrent_id": "42027",
+  "naziv": "Dalibor Room 1",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Dalibor Room 1",
+   "P": "300",
+   "R": "200",
+   "S": "1",
+   "AI": "44.97084",
+   "AJ": "14.7494"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "P": "20"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "",
+  "vrsta": "Soba"
+ },
+ {
+  "row": 46,
+  "myrent_id": "42028",
+  "naziv": "Dalibor Room 2",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Dalibor Room 2",
+   "P": "300",
+   "R": "200",
+   "S": "1",
+   "AI": "44.97084",
+   "AJ": "14.7494"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "P": "20"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "",
+  "vrsta": "Soba"
+ },
+ {
+  "row": 47,
+  "myrent_id": "42029",
+  "naziv": "Dalibor Room 3",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Dalibor Room 3",
+   "P": "300",
+   "R": "200",
+   "S": "1",
+   "AI": "44.97084",
+   "AJ": "14.7494"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "P": "20"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "",
+  "vrsta": "Soba"
+ },
+ {
+  "row": 48,
+  "myrent_id": "42030",
+  "naziv": "Dalibor Room 4",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Dalibor Room 4",
+   "P": "300",
+   "R": "200",
+   "S": "1",
+   "AI": "44.97084",
+   "AJ": "14.7494"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "P": "17"
+  },
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "profile.size=17",
+    "napomena": "HR opis navodi sobu od 20 m²; profil kaže 17 m² (predložen fill Povrsina_m2=17 iz profila)"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "",
+  "vrsta": "Soba"
+ },
+ {
+  "row": 49,
+  "myrent_id": "42188",
+  "naziv": "Libera A2 1st Floor",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Libera A2 1st Floor",
+   "R": "400",
+   "S": "1",
+   "AI": "44.9712484",
+   "AJ": "14.748435"
+  },
+  "apartmani_fill": {
+   "N": "1"
+  },
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "terasa",
+    "myrent": "amenity: terasa; opis: balkon",
+    "napomena": "Amenity kaže terasa, HR/EN opis i naslov kažu balkon na 1. katu"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 50,
+  "myrent_id": "42187",
+  "naziv": "Libera A2 Groundfloor",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Libera A2 Groundfloor",
+   "P": "450",
+   "R": "400",
+   "S": "1",
+   "AI": "44.9712484",
+   "AJ": "14.748435"
+  },
+  "apartmani_fill": {
+   "N": "1"
+  },
+  "conflicts": [
+   {
+    "field": "Povrsina_m2",
+    "baza": "35",
+    "myrent": "40",
+    "napomena": ""
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 51,
+  "myrent_id": "42186",
+  "naziv": "Libera A4",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Libera A4",
+   "P": "450",
+   "R": "400",
+   "S": "1",
+   "AI": "44.9712484",
+   "AJ": "14.748435"
+  },
+  "apartmani_fill": {
+   "N": "2"
+  },
+  "conflicts": [
+   {
+    "field": "Kapacitet",
+    "baza": "3+1=4",
+    "myrent": "5",
+    "napomena": "Kapacitet+Dodatni_lezajevi vs guests_max"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 52,
+  "myrent_id": "15238",
+  "naziv": "Nadica 1. kat",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Nadica 1. kat",
+   "P": "450",
+   "R": "400",
+   "AI": "44.9712742847962",
+   "AJ": "14.7481412888556"
+  },
+  "apartmani_fill": {
+   "P": "40"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 53,
+  "myrent_id": "22480",
+  "naziv": "Nadica Room 1",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Nadica Room 1",
+   "P": "450",
+   "R": "400",
+   "S": "1",
+   "AI": "44.97126517630463",
+   "AJ": "14.748094112442736"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "P": "19"
+  },
+  "conflicts": [
+   {
+    "field": "Kapacitet",
+    "baza": "2+1=3",
+    "myrent": "2",
+    "napomena": "Kapacitet+Dodatni_lezajevi vs guests_max"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "",
+  "vrsta": "Soba"
+ },
+ {
+  "row": 54,
+  "myrent_id": "22481",
+  "naziv": "Nadica Room 2",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Nadica Room 2",
+   "P": "450",
+   "R": "400",
+   "S": "1",
+   "AI": "44.97126517630463",
+   "AJ": "14.748094112442736"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "P": "17"
+  },
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "oboje",
+    "myrent": "amenity: Balkon + terasa; opis: soba nema balkon",
+    "napomena": "HR opis: 'soba nema balkon', samo zajednička terasa u prizemlju; amenities sadrže Balkon i Balcony covered"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "",
+  "vrsta": "Soba"
+ },
+ {
+  "row": 55,
+  "myrent_id": "22482",
+  "naziv": "Nadica Room 3",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Nadica Room 3",
+   "P": "450",
+   "R": "400",
+   "S": "1",
+   "AI": "44.97126517630463",
+   "AJ": "14.748094112442736"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "P": "20"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "",
+  "vrsta": "Soba"
+ },
+ {
+  "row": 56,
+  "myrent_id": "22483",
+  "naziv": "Nadica Room 4",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Nadica Room 4",
+   "P": "450",
+   "R": "400",
+   "S": "1",
+   "AI": "44.97126517630463",
+   "AJ": "14.748094112442736"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "P": "19"
+  },
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "oboje",
+    "myrent": "amenity: Balkon + terasa; opis: nema balkon",
+    "napomena": "HR opis: soba nema balkon, zajednička terasa u prizemlju; amenities sadrže Balkon i Balcony covered. Opis spominje pogled na vrt, amenities imaju i planine i vrt."
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "",
+  "vrsta": "Soba"
+ },
+ {
+  "row": 57,
+  "myrent_id": "15239",
+  "naziv": "Nadica Studio",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Nadica Studio",
+   "P": "450",
+   "R": "400",
+   "S": "1",
+   "AI": "44.9712742847962",
+   "AJ": "14.7481412888556"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "P": "30"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Studio: profile.bedrooms=1 (predložen Spavace_sobe=1, provjeriti je li za studio poželjno 0/1)",
+  "vrsta": "Studio"
+ },
+ {
+  "row": 58,
+  "myrent_id": "15240",
+  "naziv": "Nadica Suteren",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Nadica Suteren",
+   "P": "450",
+   "R": "400",
+   "AI": "44.9712742847962",
+   "AJ": "14.7481412888556"
+  },
+  "apartmani_fill": {
+   "P": "40"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 59,
+  "myrent_id": "42120",
+  "naziv": "Šale Marija 1",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Šale Marija 1",
+   "P": "450",
+   "R": "400",
+   "S": "1",
+   "AI": "44.9715196",
+   "AJ": "14.747419",
+   "Q": "Vela plaža",
+   "AD": "hladnjak, posteljina i ručnici, pribor za prvu pomoć"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "P": "20"
+  },
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "opis: balkon u prizemlju; amenities: nema balkon/terasu",
+    "napomena": "Terasa_balkon nije predložen jer amenity ne postoji"
+   },
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "opis: besplatni Wi-Fi; amenities: nema Wifi",
+    "napomena": "WiFi nije predložen"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "",
+  "vrsta": "Soba"
+ },
+ {
+  "row": 60,
+  "myrent_id": "42121",
+  "naziv": "Šale Marija 2",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Šale Marija 2",
+   "P": "450",
+   "R": "400",
+   "S": "1",
+   "AI": "44.9715196",
+   "AJ": "14.747419",
+   "Q": "Vela plaža",
+   "AD": "hladnjak, posteljina i ručnici, pribor za prvu pomoć"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "P": "20"
+  },
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "terasa",
+    "myrent": "amenity: terasa; opis/naslov: privatni balkon",
+    "napomena": "Amenities terasa (i krovna terasa), HR opis i naslov kažu privatni balkon"
+   },
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "opis: besplatni Wi-Fi; amenities: nema Wifi",
+    "napomena": "WiFi nije predložen"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "",
+  "vrsta": "Soba"
+ },
+ {
+  "row": 61,
+  "myrent_id": "42122",
+  "naziv": "Šale Marija 3",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Šale Marija 3",
+   "P": "450",
+   "R": "400",
+   "S": "1",
+   "AI": "44.9715196",
+   "AJ": "14.747419",
+   "Q": "Vela plaža",
+   "AD": "hladnjak, posteljina i ručnici, pribor za prvu pomoć"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "P": "20"
+  },
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "opis: besplatni Wi-Fi; amenities: nema Wifi",
+    "napomena": "WiFi nije predložen"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "",
+  "vrsta": "Soba"
+ },
+ {
+  "row": 62,
+  "myrent_id": "42123",
+  "naziv": "Šale Marija 4",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Šale Marija 4",
+   "P": "450",
+   "R": "400",
+   "S": "1",
+   "AI": "44.9715196",
+   "AJ": "14.747419",
+   "Q": "Vela plaža",
+   "AD": "hladnjak, posteljina i ručnici, pribor za prvu pomoć"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "P": "20"
+  },
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "opis: terasa u prizemlju; amenities: nema balkon/terasu",
+    "napomena": "Terasa_balkon nije predložen jer amenity ne postoji"
+   },
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "opis: besplatni Wi-Fi; amenities: nema Wifi",
+    "napomena": "WiFi nije predložen"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "",
+  "vrsta": "Soba"
+ },
+ {
+  "row": 63,
+  "myrent_id": "42262",
+  "naziv": "Tea",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Tea",
+   "P": "30",
+   "R": "10",
+   "S": "1",
+   "AI": "44.9699654",
+   "AJ": "14.7575653"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "P": "20"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Studio: profile.bedrooms=1 (predložen Spavace_sobe=1, provjeriti za studio). Prvi poziv amenities vratio Not Found, ponovljen uspješno",
+  "vrsta": "Studio"
+ },
+ {
+  "row": 64,
+  "myrent_id": "42380",
+  "naziv": "Katarina A2",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Katarina A2",
+   "P": "50",
+   "R": "400",
+   "AI": "44.968396",
+   "AJ": "14.76541"
+  },
+  "apartmani_fill": {
+   "P": "35"
+  },
+  "conflicts": [
+   {
+    "field": "Kapacitet",
+    "baza": "2+2=4",
+    "myrent": "3",
+    "napomena": "Kapacitet+Dodatni_lezajevi vs guests_max"
+   },
+   {
+    "field": "MyRent interno",
+    "baza": "terasa",
+    "myrent": "amenity: terasa; opis: balkon s pogledom na more",
+    "napomena": "Amenities imaju terasu (nema Balkon), HR opis i naslov kažu balkon"
+   },
+   {
+    "field": "MyRent interno",
+    "baza": "na upit",
+    "myrent": "amenities: 'Kućni ljubimci dozvoljeni' + 'na upit' + 'prihvaćeni na zahtjev'; opis: pet-friendly",
+    "napomena": "Istovremeno dozvoljeni i na upit; baza 'na upit'"
+   },
+   {
+    "field": "MyRent interno",
+    "baza": "prizemlje",
+    "myrent": "opis: prizemlje, ali 40 stepenica do apartmana",
+    "napomena": "Kat u bazi = prizemlje odgovara opisu; provjeriti jer 40 stepenica"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 65,
+  "myrent_id": "42381",
+  "naziv": "Katarina Studio",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Katarina Studio",
+   "P": "50",
+   "R": "400",
+   "S": "1",
+   "AI": "44.968396",
+   "AJ": "14.76541"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "O": "prizemlje",
+   "P": "25"
+  },
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "Kućni ljubimci: dozvoljeni + na zahtjev + na upit; opis: pet-friendly",
+    "napomena": "Kontradiktorni pet amenityji u MyRentu; baza X=na upit"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Kat prizemlje iz opisa (opis spominje i ~50 stepenica do apartmana - provjeriti).",
+  "vrsta": "Studio"
+ },
+ {
+  "row": 66,
+  "myrent_id": "22770",
+  "naziv": "Lori-Blue",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Lori - Blue",
+   "P": "50",
+   "R": "400",
+   "X": "da",
+   "AI": "44.968396",
+   "AJ": "14.76541"
+  },
+  "apartmani_fill": {
+   "P": "45"
+  },
+  "conflicts": [
+   {
+    "field": "Kapacitet",
+    "baza": "4 (2+2)",
+    "myrent": "3",
+    "napomena": "Kapacitet (G)+Dodatni (H) ne odgovara guests_max u MyRentu"
+   },
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "nema pet amenity; opis: 'primamo jednog kućnog ljubimca'",
+    "napomena": "Dodati pet amenity u MyRent"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "X=da iz opisa (nema pet amenity). MyRent ima puno nebitnih amenityja (jacuzzi, sauna, biljar) - ignorirano.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 67,
+  "myrent_id": "22776",
+  "naziv": "Lori-Red",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Lori - Red",
+   "P": "50",
+   "R": "400",
+   "X": "da",
+   "AI": "44.968396",
+   "AJ": "14.76541"
+  },
+  "apartmani_fill": {
+   "P": "45"
+  },
+  "conflicts": [
+   {
+    "field": "Kapacitet",
+    "baza": "4 (2+2)",
+    "myrent": "3",
+    "napomena": "Kapacitet (G)+Dodatni (H) ne odgovara guests_max u MyRentu"
+   },
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "nema pet amenity; opis: prima jednog ljubimca",
+    "napomena": "Dodati pet amenity u MyRent"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "X=da iz opisa (nema pet amenity). Nebitni amenityji ignorirani.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 68,
+  "myrent_id": "41992",
+  "naziv": "Lea",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Lea",
+   "P": "150",
+   "R": "150",
+   "AI": "44.9681592",
+   "AJ": "14.7659329"
+  },
+  "apartmani_fill": {
+   "P": "45"
+  },
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "Kućni ljubimci: dozvoljeni + na zahtjev + na upit + mali ljubimci + naknada",
+    "napomena": "Kontradiktorni pet amenityji; baza X=na upit"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 69,
+  "myrent_id": "43022",
+  "naziv": "A2A",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Anny Sunny Baska A2A",
+   "P": "200",
+   "R": "50",
+   "AI": "44.971",
+   "AJ": "14.751795"
+  },
+  "apartmani_fill": {
+   "P": "35"
+  },
+  "conflicts": [
+   {
+    "field": "Kapacitet",
+    "baza": "3 (2+1)",
+    "myrent": "2",
+    "napomena": "Kapacitet (G)+Dodatni (H) ne odgovara guests_max u MyRentu"
+   },
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "guests_max 2; opis: 2-3 gosta (pomoćni ležaj)",
+    "napomena": ""
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Nema View amenityja - Pogled nije predložen.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 70,
+  "myrent_id": "43023",
+  "naziv": "A2B",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Anny Sunny Baska A2B",
+   "P": "200",
+   "R": "50",
+   "AI": "44.971",
+   "AJ": "14.751795"
+  },
+  "apartmani_fill": {
+   "P": "35"
+  },
+  "conflicts": [
+   {
+    "field": "Terasa_balkon",
+    "baza": "terasa",
+    "myrent": "amenity Terasa; opis: 'Apartman nema terasu, ali ima stol sa stolicama ispred ulaza'",
+    "napomena": "I MyRent interno - provjeriti"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Kat prizemlje u bazi = MyRent amenity Prizemlje.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 71,
+  "myrent_id": "43024",
+  "naziv": "A4",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Anny Sunny Baska A4",
+   "P": "200",
+   "R": "50",
+   "AI": "44.971",
+   "AJ": "14.751795"
+  },
+  "apartmani_fill": {
+   "P": "40"
+  },
+  "conflicts": [
+   {
+    "field": "Kapacitet",
+    "baza": "4 (4+0)",
+    "myrent": "5",
+    "napomena": "Opis kaže 4-5 osoba"
+   },
+   {
+    "field": "Terasa_balkon",
+    "baza": "balkon",
+    "myrent": "Balkon + Balcony covered + Terasa; opis: 'velika terasa u hladu'",
+    "napomena": "Možda oboje/terasa"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 72,
+  "myrent_id": "43025",
+  "naziv": "A6",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Anny Sunny Baska A6",
+   "P": "200",
+   "R": "50",
+   "AI": "44.971",
+   "AJ": "14.751795"
+  },
+  "apartmani_fill": {
+   "P": "81"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Opis navodi da nema TV-a.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 73,
+  "myrent_id": "43026",
+  "naziv": "A8",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Anny Sunny Baska A8",
+   "P": "200",
+   "R": "50",
+   "AI": "44.971",
+   "AJ": "14.751795"
+  },
+  "apartmani_fill": {
+   "P": "164"
+  },
+  "conflicts": [
+   {
+    "field": "Kapacitet",
+    "baza": "9 (8+1)",
+    "myrent": "8",
+    "napomena": "Kapacitet (G)+Dodatni (H) ne odgovara guests_max u MyRentu"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 74,
+  "myrent_id": "42065",
+  "naziv": "Ingrid",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Ingrid",
+   "P": "30",
+   "R": "50",
+   "X": "ne",
+   "AI": "44.969949",
+   "AJ": "14.757497"
+  },
+  "apartmani_fill": {
+   "P": "55"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "X=ne iz opisa/naslova (nema pet amenity). get_property_profile prvi poziv vratio 'Not Found', ponovni uspio.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 75,
+  "myrent_id": "42034",
+  "naziv": "Valter",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Valter",
+   "P": "10",
+   "R": "10",
+   "AI": "44.969721",
+   "AJ": "14.757255"
+  },
+  "apartmani_fill": {
+   "P": "30"
+  },
+  "conflicts": [
+   {
+    "field": "Kapacitet",
+    "baza": "4 (2+2)",
+    "myrent": "3",
+    "napomena": "Kapacitet (G)+Dodatni (H) ne odgovara guests_max u MyRentu"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "T prazno; MyRent nema balkon/terasu - ništa predloženo.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 76,
+  "myrent_id": "22665",
+  "naziv": "Lana",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Lana",
+   "P": "800",
+   "R": "800",
+   "X": "ne",
+   "AI": "44.97317408913281",
+   "AJ": "14.744065376123343"
+  },
+  "apartmani_fill": {
+   "P": "50"
+  },
+  "conflicts": [
+   {
+    "field": "Kapacitet",
+    "baza": "6 (4+2)",
+    "myrent": "5",
+    "napomena": "Kapacitet (G)+Dodatni (H) ne odgovara guests_max u MyRentu"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "X=ne iz opisa (nema pet amenity). Pogled more u bazi: nema View amenity, naslov spominje pogled na planinu i more - ok.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 77,
+  "myrent_id": "22627",
+  "naziv": "Rosmarino",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Rosmarino",
+   "P": "400",
+   "R": "500",
+   "O": "planine",
+   "AI": "44.969582",
+   "AJ": "14.746673"
+  },
+  "apartmani_fill": {
+   "P": "60"
+  },
+  "conflicts": [
+   {
+    "field": "Kapacitet",
+    "baza": "6 (4+2)",
+    "myrent": "5",
+    "napomena": "Kapacitet (G)+Dodatni (H) ne odgovara guests_max u MyRentu"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "O=planine iz naslova/motta (nema View amenity). Kat prizemlje = MyRent Prizemlje.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 78,
+  "myrent_id": "42069",
+  "naziv": "Adriana",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Adriana",
+   "P": "320",
+   "R": "400",
+   "X": "ne",
+   "AI": "44.9693221",
+   "AJ": "14.7471451"
+  },
+  "apartmani_fill": {
+   "P": "70"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "X=ne iz opisa ('apartman bez kućnih ljubimaca'; nema pet amenity). Nema View amenity.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 79,
+  "myrent_id": "22605",
+  "naziv": "Nada 1",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Nada 1",
+   "P": "320",
+   "R": "400",
+   "U": "da",
+   "AI": "44.96913607556346",
+   "AJ": "14.747316218673495"
+  },
+  "apartmani_fill": {
+   "P": "70"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "U=da iz opisa ('privatno parkiralište'; nema parking amenity u MyRentu). Kat 1 potvrđen opisom. Nema View amenity.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 80,
+  "myrent_id": "23016",
+  "naziv": "Nada 2",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Nada 2",
+   "P": "320",
+   "R": "400",
+   "T": "balkon",
+   "AI": "44.96913607556346",
+   "AJ": "14.747316218673495"
+  },
+  "apartmani_fill": {
+   "P": "70"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "T=balkon iz opisa ('privatni balkon'; nema balkon amenity). Kat 1 potvrđen opisom. Location amenity Planina/Grad nisu View - Pogled nije predložen.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 81,
+  "myrent_id": "41670",
+  "naziv": "Sea&Sun 4 my T",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Sea&Sun 4 my T",
+   "P": "350",
+   "R": "350",
+   "X": "ne",
+   "AI": "44.969239",
+   "AJ": "14.747772"
+  },
+  "apartmani_fill": {
+   "P": "42"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "X=ne iz opisa ('ne možemo primiti kućne ljubimce'; nema pet amenity).",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 82,
+  "myrent_id": "42261",
+  "naziv": "Marina",
+  "skipped": "neaktivan u MyRentu",
+  "opisi_fill": {},
+  "apartmani_fill": {},
+  "conflicts": [],
+  "opis_hr_spremljen": false,
+  "notes": "",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 83,
+  "myrent_id": "22823",
+  "naziv": "Ema",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Ema",
+   "P": "320",
+   "R": "400",
+   "AI": "44.96921715608433",
+   "AJ": "14.748025653929158"
+  },
+  "apartmani_fill": {
+   "P": "40"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Ljubimci dozvoljeni (amenity + opis, max 1) = baza da. T oboje = Balkon + terasa.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 84,
+  "myrent_id": "42133",
+  "naziv": "Lavanda",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Lavanda",
+   "AI": "44.9692136",
+   "AJ": "14.748067"
+  },
+  "apartmani_fill": {},
+  "conflicts": [
+   {
+    "field": "Kapacitet",
+    "baza": "4 (2+2)",
+    "myrent": "3",
+    "napomena": "Opis kaže 2-4 osobe -> i MyRent interno"
+   },
+   {
+    "field": "Plaza_udaljenost (P)",
+    "baza": "200",
+    "myrent": "350",
+    "napomena": "Opis u MyRentu kaže ~200 m (MyRent interno)"
+   },
+   {
+    "field": "Centar_udaljenost (R)",
+    "baza": "300",
+    "myrent": "350",
+    "napomena": "Opis u MyRentu kaže 300 m (MyRent interno)"
+   },
+   {
+    "field": "Terasa_balkon",
+    "baza": "balkon",
+    "myrent": "Balkon + Balcony covered; opis: 'velika natkrivena terasa'",
+    "napomena": "Provjeriti balkon vs terasa"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Apartmani N/O/P već popunjeni i usklađeni (1 / 1 / 45).",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 85,
+  "myrent_id": "22629",
+  "naziv": "Damir",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Damir",
+   "P": "250",
+   "R": "1200",
+   "AI": "44.96273691173758",
+   "AJ": "14.744467796418672"
+  },
+  "apartmani_fill": {
+   "P": "55"
+  },
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "amenity Prizemlje; naslov/motto: apartman na dva kata / dvije etaže",
+    "napomena": "Kat nije predložen"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Ljubimci nisu dopušteni (amenity + opis) = baza ne. R iz City center 1200 m (Downtown 1500). Nebitni amenityji ignorirani.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 86,
+  "myrent_id": "22643",
+  "naziv": "Gordana Bakic",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Gordana Bakic",
+   "P": "250",
+   "R": "1200",
+   "AI": "44.96273691173758",
+   "AJ": "14.744467796418672"
+  },
+  "apartmani_fill": {
+   "P": "55"
+  },
+  "conflicts": [
+   {
+    "field": "Pogled",
+    "baza": "planine",
+    "myrent": "View amenities: Bay view, Pogled na grad, Planinski pogled",
+    "napomena": "MyRent ima 'Bay view' (pogled na zaljev/more) sto bi po pravilu jaceg pogleda dalo 'more'; provjeriti"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Kat (Apartmani O) nije predlozen: amenity 'Prizemlje', ali naslov opisa kaze 'na dva kata' / motto 'na dvije etaze' - nejasno. Kucni ljubimci 'ne' potvrdjeno amenity + opis.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 87,
+  "myrent_id": "22649",
+  "naziv": "Villa Damir",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Villa Damir",
+   "P": "250",
+   "R": "1200",
+   "AI": "44.96273691173758",
+   "AJ": "14.744467796418672"
+  },
+  "apartmani_fill": {
+   "P": "100"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Kat nije predlozen (amenity Prizemlje + Stepenice, nema eksplicitno u opisu). Sve ostale vrijednosti u bazi slazu se s MyRentom.",
+  "vrsta": "Vila"
+ },
+ {
+  "row": 88,
+  "myrent_id": "42711",
+  "naziv": "Lucija 1",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Lucija 1",
+   "P": "150",
+   "R": "700",
+   "S": "1",
+   "AI": "44.963006",
+   "AJ": "14.745386"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "P": "23"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Kat 'prizemlje' u bazi potvrdjen opisom. WiFi i ljubimci: MyRent nema amenity -> bez prijedloga.",
+  "vrsta": "Soba"
+ },
+ {
+  "row": 89,
+  "myrent_id": "42769",
+  "naziv": "Lucija 10",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Lucija 10",
+   "P": "150",
+   "R": "700",
+   "S": "1",
+   "AI": "44.963006",
+   "AJ": "14.745386"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "O": "1",
+   "P": "18"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Kat iz opisa: 'Prvi kat'. WiFi/ljubimci: nema amenity.",
+  "vrsta": "Soba"
+ },
+ {
+  "row": 90,
+  "myrent_id": "42770",
+  "naziv": "Lucija 11",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Lucija 11",
+   "P": "150",
+   "R": "700",
+   "S": "1",
+   "AI": "44.963006",
+   "AJ": "14.745386"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "O": "2",
+   "P": "19"
+  },
+  "conflicts": [
+   {
+    "field": "Kapacitet",
+    "baza": "2 + 0 dodatnih = 2",
+    "myrent": "guests_max 3",
+    "napomena": "Opis: 'Dvokrevetna soba s pomocnim lezajem (do 3 osobe)'"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Kat iz opisa: 'Drugi kat'. Balkon zatvoreni (Balcony covered).",
+  "vrsta": "Soba"
+ },
+ {
+  "row": 91,
+  "myrent_id": "42771",
+  "naziv": "Lucija 12",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Lucija 12",
+   "P": "150",
+   "R": "700",
+   "S": "1",
+   "AI": "44.963006",
+   "AJ": "14.745386"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "O": "2",
+   "P": "17"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Kat iz opisa: 'Drugi kat'.",
+  "vrsta": "Soba"
+ },
+ {
+  "row": 92,
+  "myrent_id": "42773",
+  "naziv": "Lucija 13",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Lucija 13",
+   "P": "150",
+   "R": "700",
+   "S": "1",
+   "AI": "44.963006",
+   "AJ": "14.745386"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "O": "2",
+   "P": "17"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Kat iz opisa: 'Drugi kat'.",
+  "vrsta": "Soba"
+ },
+ {
+  "row": 93,
+  "myrent_id": "42774",
+  "naziv": "Lucija 14",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Lucija 14",
+   "P": "150",
+   "R": "700",
+   "S": "1",
+   "AI": "44.963006",
+   "AJ": "14.745386"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "O": "2",
+   "P": "15"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Kat iz opisa: 'Drugi kat'.",
+  "vrsta": "Soba"
+ },
+ {
+  "row": 94,
+  "myrent_id": "42775",
+  "naziv": "Lucija 15",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Lucija 15",
+   "P": "150",
+   "R": "700",
+   "S": "1",
+   "AI": "44.963006",
+   "AJ": "14.745386"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "O": "2",
+   "P": "18"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Kat iz opisa: 'Drugi kat'.",
+  "vrsta": "Soba"
+ },
+ {
+  "row": 95,
+  "myrent_id": "42755",
+  "naziv": "Lucija 2",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Lucija 2",
+   "P": "150",
+   "R": "700",
+   "S": "1",
+   "AI": "44.963006",
+   "AJ": "14.745386"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "P": "15"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Kat 'prizemlje' potvrdjen opisom; pogled dvoriste potvrdjen (Courtyard view).",
+  "vrsta": "Soba"
+ },
+ {
+  "row": 96,
+  "myrent_id": "42756",
+  "naziv": "Lucija 3",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Lucija 3",
+   "P": "150",
+   "R": "700",
+   "S": "1",
+   "AI": "44.963006",
+   "AJ": "14.745386",
+   "O": "dvorište"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "P": "16"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Pogled 'dvorište' preuzet iz HR opisa ('Terasa s pogledom na dvoriste'); MyRent nema View amenity. Kat 'prizemlje' potvrdjen.",
+  "vrsta": "Soba"
+ },
+ {
+  "row": 97,
+  "myrent_id": "42757",
+  "naziv": "Lucija 5",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Lucija 5",
+   "P": "150",
+   "R": "700",
+   "S": "1",
+   "AI": "44.963006",
+   "AJ": "14.745386"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "O": "1",
+   "P": "23"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Kat iz opisa: 'Prvi kat'.",
+  "vrsta": "Soba"
+ },
+ {
+  "row": 98,
+  "myrent_id": "42758",
+  "naziv": "Lucija 6",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Lucija 6",
+   "P": "150",
+   "R": "700",
+   "S": "1",
+   "AI": "44.963006",
+   "AJ": "14.745386"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "O": "1",
+   "P": "31"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Kat iz opisa: 'Prvi kat'.",
+  "vrsta": "Soba"
+ },
+ {
+  "row": 99,
+  "myrent_id": "42760",
+  "naziv": "Lucija 7",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Lucija 7",
+   "P": "150",
+   "R": "700",
+   "S": "1",
+   "AI": "44.963006",
+   "AJ": "14.745386"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "O": "1",
+   "P": "16"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Kat iz opisa: 'Prvi kat'.",
+  "vrsta": "Soba"
+ },
+ {
+  "row": 100,
+  "myrent_id": "42761",
+  "naziv": "Lucija 8",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Lucija 8",
+   "P": "150",
+   "R": "700",
+   "S": "1",
+   "AI": "44.963006",
+   "AJ": "14.745386"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "O": "1",
+   "P": "14"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Kat iz opisa: 'Prvi kat'.",
+  "vrsta": "Soba"
+ },
+ {
+  "row": 101,
+  "myrent_id": "42106",
+  "naziv": "Antica Rapska A6",
+  "skipped": "neaktivan u MyRentu",
+  "opisi_fill": {},
+  "apartmani_fill": {},
+  "conflicts": [],
+  "opis_hr_spremljen": false,
+  "notes": "Duplikat/neaktivan (guests_max 1).",
+  "vrsta": ""
+ },
+ {
+  "row": 102,
+  "myrent_id": "42074",
+  "naziv": "Antica Rapska App",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Antica Rapska App",
+   "R": "50",
+   "AI": "44.9707427",
+   "AJ": "14.7529479"
+  },
+  "apartmani_fill": {
+   "N": "1"
+  },
+  "conflicts": [
+   {
+    "field": "Kapacitet",
+    "baza": "4 + 2 dodatnih = 6",
+    "myrent": "guests_max 5",
+    "napomena": "Opis: 'smjestaj do 5 osoba (optimalno 4)'"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "P (150) vec u bazi i slaze se. Kat 'prizemlje' i 75 m2 potvrdjeni opisom. Pogled: nema View amenity. Ljubimci: nema amenity.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 103,
+  "myrent_id": "42075",
+  "naziv": "Antica Rapska Studio",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Antica Rapska Studio",
+   "P": "150",
+   "R": "50",
+   "S": "1",
+   "AI": "44.9707427",
+   "AJ": "14.7529479"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "O": "prizemlje",
+   "P": "30"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Kat iz opisa: 'Smjesten u prizemlju'. Studio (MyRent bedrooms=1).",
+  "vrsta": "Studio"
+ },
+ {
+  "row": 104,
+  "myrent_id": "42107",
+  "naziv": "Antica Rapska Studio",
+  "skipped": "neaktivan u MyRentu",
+  "opisi_fill": {},
+  "apartmani_fill": {},
+  "conflicts": [],
+  "opis_hr_spremljen": false,
+  "notes": "Duplikat/neaktivan (guests_max 1).",
+  "vrsta": ""
+ },
+ {
+  "row": 105,
+  "myrent_id": "42264",
+  "naziv": "Blunest",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Blunest",
+   "P": "100",
+   "R": "30",
+   "AI": "44.9693368",
+   "AJ": "14.7630109"
+  },
+  "apartmani_fill": {},
+  "conflicts": [
+   {
+    "field": "Kapacitet",
+    "baza": "3 + 0 dodatnih = 3",
+    "myrent": "guests_max 4",
+    "napomena": "MyRent: 2 spavace sobe, 4 kreveta"
+   },
+   {
+    "field": "Spavace_sobe",
+    "baza": "1",
+    "myrent": "2",
+    "napomena": "Opis: 'dvije spavace sobe' (jedna bez prozora) u donjoj razini"
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Kat nije predlozen: dvoetazni (prizemlje: kuhinja+kupaonica; podrum: spavace sobe). Terasa_balkon nije predlozeno: opis 'Nema balkona'. Parking privatni ~400 m (baza 'da' ok).",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 106,
+  "myrent_id": "22616",
+  "naziv": "Goran A2",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Goran A2",
+   "P": "450",
+   "R": "450",
+   "X": "ne",
+   "AI": "44.97020632865407",
+   "AJ": "14.745765912810292"
+  },
+  "apartmani_fill": {
+   "P": "33"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Kucni_ljubimci 'ne' iz HR opisa ('ne prima kucne ljubimce'); MyRent nema pets amenity. Kat 1 u bazi (nema u opisu, ne proturjeci).",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 107,
+  "myrent_id": "24353",
+  "naziv": "Goran Studio 1",
+  "skipped": "",
+  "opisi_fill": {
+   "M": "Goran Studio 1",
+   "P": "450",
+   "R": "450",
+   "S": "1",
+   "X": "ne",
+   "AI": "44.97020632865407",
+   "AJ": "14.745765912810292"
+  },
+  "apartmani_fill": {
+   "P": "30"
+  },
+  "conflicts": [
+   {
+    "field": "Spavace_sobe",
+    "baza": "(prazno; Tip_jedinice=Studio)",
+    "myrent": "bedrooms=1",
+    "napomena": "Studio u bazi, MyRent ima 1 spavacu sobu (Bedroom: 1) - nije upisano, provjeriti"
+   }
+  ],
+  "opis_hr_spremljen": "da",
+  "notes": "X=ne iz HR opisa ('okruzenje bez kucnih ljubimaca'), nema amenity za ljubimce. Nema Wifi amenityja u MyRentu. Nema View amenityja. Centar iz 'City center' 450 m.",
+  "vrsta": "Studio"
+ },
+ {
+  "row": 108,
+  "myrent_id": "22611",
+  "naziv": "Goran Studio 2",
+  "skipped": "",
+  "opisi_fill": {
+   "M": "Goran Studio 2",
+   "P": "450",
+   "R": "450",
+   "S": "1",
+   "X": "ne",
+   "AI": "44.97020632865407",
+   "AJ": "14.745765912810292"
+  },
+  "apartmani_fill": {
+   "P": "25"
+  },
+  "conflicts": [
+   {
+    "field": "Spavace_sobe",
+    "baza": "(prazno; Tip_jedinice=Studio)",
+    "myrent": "bedrooms=1",
+    "napomena": "Studio u bazi, MyRent ima 1 spavacu sobu - nije upisano, provjeriti"
+   }
+  ],
+  "opis_hr_spremljen": "da",
+  "notes": "X=ne iz HR opisa ('kucni ljubimci nisu dozvoljeni'), nema amenity za ljubimce. Nema Wifi amenityja. Nema View amenityja. Balkon potvrden.",
+  "vrsta": "Studio"
+ },
+ {
+  "row": 109,
+  "myrent_id": "22652",
+  "naziv": "Jadranka",
+  "skipped": "",
+  "opisi_fill": {
+   "M": "Jadranka",
+   "P": "450",
+   "R": "450",
+   "AI": "44.97029361791892",
+   "AJ": "14.745857118913401"
+  },
+  "apartmani_fill": {
+   "P": "70"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": "da",
+  "notes": "Sve postojece vrijednosti (planine, oboje, parking, ljubimci ne, kupaonice 1, 2 sobe, prizemlje) potvrdjene u MyRentu. MyRent amenities sadrze i sumnjive stavke (Jacuzzi, Sauna, Wellness/spa, Vruca kupelj, Trampolin, Biljar, Kosarkasko igraliste) - vjerojatno kopirani predlozak, nije preneseno.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 110,
+  "myrent_id": "23004",
+  "naziv": "Ljubica A2",
+  "skipped": "",
+  "opisi_fill": {
+   "M": "Ljubica A2",
+   "P": "450",
+   "R": "400",
+   "AI": "44.96978506120384",
+   "AJ": "14.74573357234966"
+  },
+  "apartmani_fill": {
+   "P": "42"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": "da",
+  "notes": "HR naslov kaze 'Apartment s terasom i vrtom', ali nema Balkon/Terasa amenityja - T nije predlozen, provjeriti. Opis: dopusten 1 kucni ljubimac (baza X=da potvrdjeno). Nema View amenityja.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 111,
+  "myrent_id": "23005",
+  "naziv": "Ljubica A4",
+  "skipped": "",
+  "opisi_fill": {
+   "M": "Ljubica A4",
+   "P": "450",
+   "R": "400",
+   "AI": "44.96978506120384",
+   "AJ": "14.74573357234966"
+  },
+  "apartmani_fill": {
+   "P": "50"
+  },
+  "conflicts": [
+   {
+    "field": "Kapacitet+Dodatni_lezajevi",
+    "baza": "4+2=6",
+    "myrent": "guests_max=5",
+    "napomena": "HR opis takodjer kaze 4 osobe + 1 dodatna = 5 gostiju"
+   }
+  ],
+  "opis_hr_spremljen": "da",
+  "notes": "Terasa, parking, ljubimci (1 ljubimac, uz naknadu), perilica rublja potvrdjeni. Nema View amenityja.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 112,
+  "myrent_id": "24655",
+  "naziv": "Meri 1 A2",
+  "skipped": "",
+  "opisi_fill": {
+   "M": "Meri 1 A2",
+   "P": "400",
+   "R": "450",
+   "AI": "44.9710474",
+   "AJ": "14.7471076"
+  },
+  "apartmani_fill": {
+   "P": "35"
+  },
+  "conflicts": [
+   {
+    "field": "Kapacitet+Dodatni_lezajevi",
+    "baza": "2+1=3",
+    "myrent": "guests_max=4",
+    "napomena": "HR opis: 'maksimalno 4 gosta, optimalno 2'"
+   },
+   {
+    "field": "MyRent interno",
+    "baza": "Bazen=zajednički",
+    "myrent": "amenities: 'Bazen - privatni' i 'Bazen - zajednički' istovremeno",
+    "napomena": "Proturjecni amenityji u MyRentu; baza kaze zajednicki"
+   }
+  ],
+  "opis_hr_spremljen": "da",
+  "notes": "Pogled vrt (Garden view), oboje (balkon+terasa), ljubimci ne, rostilj, prizemlje (naslov) potvrdjeni.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 113,
+  "myrent_id": "41755",
+  "naziv": "Meri 2 Kiwi",
+  "skipped": "",
+  "opisi_fill": {
+   "M": "Meri 2 Kiwi",
+   "P": "400",
+   "R": "400",
+   "AI": "44.9710474",
+   "AJ": "14.7471076"
+  },
+  "apartmani_fill": {
+   "P": "35"
+  },
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "Bazen=zajednički",
+    "myrent": "amenities: 'Bazen - privatni' i 'Bazen - zajednički' istovremeno",
+    "napomena": "Proturjecni amenityji u MyRentu; baza kaze zajednicki"
+   }
+  ],
+  "opis_hr_spremljen": "da",
+  "notes": "Nema Klimatizacija amenityja u MyRentu (V ostaje prazno). Planine, terasa, ljubimci ne, prizemlje, rostilj, kapacitet 3 potvrdjeni. Sobe u profilu bez kreveta.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 114,
+  "myrent_id": "22591",
+  "naziv": "Meri 4 - 1. floor",
+  "skipped": "",
+  "opisi_fill": {
+   "M": "Meri 4 - 1. floor",
+   "P": "400",
+   "R": "450",
+   "AI": "44.9710474",
+   "AJ": "14.7471076"
+  },
+  "apartmani_fill": {
+   "P": "35"
+  },
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "Kucni_ljubimci=ne",
+    "myrent": "amenity 'Ljubimci nisu dopušteni'; HR opis kaze i 'u ovom apartmanu dozvoljeno drzanje kucnih ljubimaca' i 'ne dopusta kucne ljubimce'",
+    "napomena": "Ispraviti recenicu u HR opisu MyRenta"
+   },
+   {
+    "field": "MyRent interno",
+    "baza": "Bazen=zajednički",
+    "myrent": "amenities 'Bazen - privatni' i 'Bazen - zajednički'",
+    "napomena": "Proturjecni amenityji; opis kaze bazen samo za goste objekta"
+   }
+  ],
+  "opis_hr_spremljen": "da",
+  "notes": "Kat 1 potvrdjen naslovom ('1.kat'). Vrt, oboje (balkon+terasa), rostilj potvrdjeni.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 115,
+  "myrent_id": "22582",
+  "naziv": "Meri A4",
+  "skipped": "",
+  "opisi_fill": {
+   "M": "Meri A4",
+   "P": "400",
+   "R": "450",
+   "S": "1",
+   "AI": "44.9710474",
+   "AJ": "14.7471076"
+  },
+  "apartmani_fill": {
+   "P": "65"
+  },
+  "conflicts": [
+   {
+    "field": "Kapacitet+Dodatni_lezajevi",
+    "baza": "4+1=5",
+    "myrent": "guests_max=4",
+    "napomena": "HR opis: 'do cetiri gosta'; MyRent ipak ima amenity 'Pomocni lezaj'"
+   }
+  ],
+  "opis_hr_spremljen": "da",
+  "notes": "Pogled: MyRent ima Planinski pogled + Garden view -> planine (potvrdjeno). Prizemlje, oboje, perilica posudja, rostilj, bazen zajednicki potvrdjeni.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 116,
+  "myrent_id": "22650",
+  "naziv": "Janezic",
+  "skipped": "",
+  "opisi_fill": {
+   "M": "Janezic",
+   "P": "450",
+   "R": "400",
+   "AI": "44.969993797714565",
+   "AJ": "14.74595368167223"
+  },
+  "apartmani_fill": {
+   "P": "50"
+  },
+  "conflicts": [
+   {
+    "field": "Kapacitet+Dodatni_lezajevi",
+    "baza": "4+2=6",
+    "myrent": "guests_max=5",
+    "napomena": "HR opis: 'do 5 osoba, najbolje za 4'"
+   }
+  ],
+  "opis_hr_spremljen": "da",
+  "notes": "profile.name je 'Janezic' (HR opis koristi 'Janezić' - mozda bolje za Naziv_web). Planine (+Garden view), oboje, prizemlje, ljubimci ne, perilica rublja, rostilj potvrdjeni. Sumnjivi amenityji kopirani iz predloska (Jacuzzi, Sauna, Wellness, Trampolin, Biljar...) - nije preneseno.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 117,
+  "myrent_id": "22998",
+  "naziv": "Gemma",
+  "skipped": "",
+  "opisi_fill": {
+   "M": "Gemma",
+   "P": "400",
+   "R": "250",
+   "AI": "44.97139041518605",
+   "AJ": "14.750905023989102"
+  },
+  "apartmani_fill": {
+   "P": "50"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": "da",
+  "notes": "Ljubimci: MyRent ima i 'Kucni ljubimci dozvoljeni' i 'prihvaceni na zahtjev' (+ 'Pets allowed small', naknada); opis 'kucni ljubimci su dobrodosli'. Baza 'na upit' ostavljena (kompatibilno). Opis spominje povisenu galeriju za dvoje djece. Nema View amenityja. Balkon, perilica rublja potvrdjeni.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 118,
+  "myrent_id": "41991",
+  "naziv": "Vanessa",
+  "skipped": "",
+  "opisi_fill": {
+   "M": "Vanessa",
+   "O": "mjesto",
+   "P": "450",
+   "R": "450",
+   "AI": "44.972286",
+   "AJ": "14.749687"
+  },
+  "apartmani_fill": {
+   "P": "55"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": "da",
+  "notes": "Pogled iz amenityja 'Pogled na grad' -> mjesto. Balkon, ljubimci ne, perilica rublja, kapacitet 5 potvrdjeni.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 119,
+  "myrent_id": "25257",
+  "naziv": "Bonefacic Nikolina B1",
+  "skipped": "",
+  "opisi_fill": {
+   "M": "Bonefacic Nikolina B1",
+   "P": "50",
+   "Q": "Vela plaža",
+   "R": "50",
+   "AI": "44.97013422003072",
+   "AJ": "14.75380180584401"
+  },
+  "apartmani_fill": {},
+  "conflicts": [
+   {
+    "field": "Kapacitet+Dodatni_lezajevi",
+    "baza": "4+0=4",
+    "myrent": "guests_max=5",
+    "napomena": "HR opis: 'idealan za 4-5 osoba'; dnevni boravak ima lezaj"
+   },
+   {
+    "field": "Povrsina_m2",
+    "baza": "55",
+    "myrent": "size=52",
+    "napomena": "HR opis kaze 'oko 55 m2'"
+   },
+   {
+    "field": "MyRent interno",
+    "baza": "Pogled=more",
+    "myrent": "amenities 'Pogled na more' + 'Pogled na plazu'; HR opis 'balkon s djelomicnim pogledom na more'",
+    "napomena": "Mozda bi trebalo 'djelomicno more'"
+   }
+  ],
+  "opis_hr_spremljen": "da",
+  "notes": "Kat 2 potvrdjen opisom ('na drugom katu'). HR opis spominje balkon, ali nema Balkon amenityja (T nije predlozen). U zadnjem odlomku HR opisa greska: 'Apartman Davor B1 Happy Stay Center'. Q iz opisa ('do Vele plaze ... nekoliko minuta').",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 120,
+  "myrent_id": "25271",
+  "naziv": "Bonefacic Nikolina Bon Bon",
+  "skipped": "",
+  "opisi_fill": {
+   "M": "Bonefacic Nikolina Bon Bon",
+   "P": "50",
+   "R": "50",
+   "S": "1",
+   "AI": "44.97013422003072",
+   "AJ": "14.75380180584401"
+  },
+  "apartmani_fill": {},
+  "conflicts": [
+   {
+    "field": "Spavace_sobe",
+    "baza": "(prazno; tip Studio)",
+    "myrent": "bedrooms=1",
+    "napomena": "Studio - nije upisano 1 spavaca soba"
+   },
+   {
+    "field": "Povrsina_m2",
+    "baza": "45",
+    "myrent": "size=30",
+    "napomena": "HR opis kaze 'studio apartman od 45 m2' - MyRent interno proturjecno"
+   }
+  ],
+  "opis_hr_spremljen": "da",
+  "notes": "Kat potkrovlje potvrdjen opisom. Terasa, pogled na more, ljubimci dozvoljeni (uz naknadu) potvrdjeni. Privatni parking u dvoristu 200 m od apartmana. Opis kaze more 30 m, motto 50 m, profil Beach 50 m. Plaza nije imenovana (Q prazno).",
+  "vrsta": "Studio"
+ },
+ {
+  "row": 121,
+  "myrent_id": "22593",
+  "naziv": "Tanja 1",
+  "skipped": "",
+  "opisi_fill": {
+   "M": "Tanja 1",
+   "P": "320",
+   "R": "400",
+   "AI": "44.96901083187528",
+   "AJ": "14.74751471244112"
+  },
+  "apartmani_fill": {
+   "P": "70"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": "da",
+  "notes": "Kat 1 potvrdjen opisom ('na prvom katu'). Kapacitet 6, 2 sobe, balkon, ljubimci na zahtjev potvrdjeni. Nema View amenityja. Opis: 'glavna plaza' 3-4 min (nije imenovana).",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 122,
+  "myrent_id": "23015",
+  "naziv": "Tanja 2",
+  "skipped": "",
+  "opisi_fill": {
+   "M": "Tanja 2",
+   "P": "320",
+   "R": "400",
+   "AI": "44.96901083187528",
+   "AJ": "14.74751471244112"
+  },
+  "apartmani_fill": {
+   "P": "70"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": "da",
+  "notes": "Kat 1 potvrdjen opisom (i Tanja 1 i Tanja 2 navode 'prvi kat'). Kapacitet 6, balkon, ljubimci na zahtjev potvrdjeni. Nema View amenityja (samo Location: Planina, Grad). Puno template amenityja (wellness, trampolin, vodeni park, nocni klub...) - nije preneseno.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 123,
+  "myrent_id": "22606",
+  "naziv": "Villa Lovorka 1",
+  "skipped": "",
+  "opisi_fill": {
+   "M": "Villa Lovorka 1",
+   "P": "320",
+   "R": "400",
+   "AI": "44.968950107564396",
+   "AJ": "14.747536172700688"
+  },
+  "apartmani_fill": {
+   "P": "72"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": "da",
+  "notes": "Kapacitet 6, 2 sobe, prizemlje (amenity), terasa, rostilj, perilica rublja i posudja, ljubimci ne - sve potvrdjeno. View amenity 'Garden view' kompatibilan s bazom 'vrt/planine'. HR naslov generican ('Apartman Lovorka s terasom i rostiljem'). Opis navodi adresu Ulica popa Petra Dorcica 28.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 124,
+  "myrent_id": "23027",
+  "naziv": "Villa Lovorka 2",
+  "skipped": "",
+  "opisi_fill": {
+   "M": "Villa Lovorka 2",
+   "P": "320",
+   "R": "400",
+   "AI": "44.968950107564396",
+   "AJ": "14.747536172700688"
+  },
+  "apartmani_fill": {
+   "P": "72"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": "da",
+  "notes": "Kapacitet 6, 2 sobe, prizemlje (amenity), terasa, rostilj, perilica rublja i posudja, ljubimci ne - sve potvrdjeno. View amenityji 'Garden view' + 'Planinski pogled' = baza 'vrt/planine'.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 125,
+  "myrent_id": "22662",
+  "naziv": "Vera",
+  "skipped": "",
+  "opisi_fill": {
+   "M": "Vera",
+   "P": "450",
+   "R": "450",
+   "AI": "44.96988753194949",
+   "AJ": "14.74607703676569"
+  },
+  "apartmani_fill": {
+   "P": "40"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": "da",
+  "notes": "Kapacitet 4, 1 soba, planinski pogled, balkon, perilica rublja, ljubimci ne - sve potvrdjeno. Opis navodi adresu Ulica popa Petra Dorcica 6. Template amenityji (wellness, vez za camac, nocni klub...) nisu preneseni.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 126,
+  "myrent_id": "23013",
+  "naziv": "Antonia 1 - 1D",
+  "skipped": "",
+  "opisi_fill": {
+   "M": "Antonia 1 - 1D",
+   "P": "450",
+   "R": "500",
+   "X": "ne",
+   "AI": "44.96967120460508",
+   "AJ": "14.746452563492964"
+  },
+  "apartmani_fill": {
+   "P": "55"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": "da",
+  "notes": "X=ne iz eksplicitne izjave HR opisa ('kucni ljubimci nisu dopusteni'); nema Pets amenityja. Kapacitet 6, 2 sobe, planinski pogled, balkon potvrdjeni. Kat nije naveden. Template amenityji nisu preneseni.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 127,
+  "myrent_id": "23014",
+  "naziv": "Antonia 2 - 1L",
+  "skipped": "",
+  "opisi_fill": {
+   "M": "Antonia 2 - 1L",
+   "P": "450",
+   "R": "500",
+   "X": "ne",
+   "AI": "44.96967120460508",
+   "AJ": "14.746452563492964"
+  },
+  "apartmani_fill": {
+   "P": "55"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": "da",
+  "notes": "X=ne iz eksplicitne izjave HR opisa ('kucni ljubimci nisu dozvoljeni'); nema Pets amenityja. Kapacitet 6, 2 sobe, planinski pogled, balkon potvrdjeni. Kat nije naveden. Puno template amenityja (vruca kupelj, wellness, vodeni park, trampolin...) - nije preneseno.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 128,
+  "myrent_id": "22562",
+  "naziv": "Melania 1 - 2D",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Melania 1 - 2D",
+   "P": "450",
+   "R": "500",
+   "AI": "44.96967120460508",
+   "AJ": "14.746452563492964"
+  },
+  "apartmani_fill": {
+   "P": "55"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Kat 2 u bazi potvrđen nazivom (2D / 2.KAT DESNO). Opis: privatni parking, bez ljubimaca - konzistentno.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 129,
+  "myrent_id": "22886",
+  "naziv": "Melania 2 - 2L",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Melania 2 - 2L",
+   "P": "450",
+   "R": "500",
+   "AI": "44.96967120460508",
+   "AJ": "14.746452563492964"
+  },
+  "apartmani_fill": {
+   "P": "55"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Naslov HR opisa potvrđuje drugi kat (baza Kat=2).",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 130,
+  "myrent_id": "42233",
+  "naziv": "Bracol",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Bracol",
+   "P": "30",
+   "R": "20",
+   "S": "1",
+   "AI": "44.9698373",
+   "AJ": "14.755765"
+  },
+  "apartmani_fill": {},
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Opis potvrđuje prizemlje i 50 m2. Parking (besplatni) ~450 m od apartmana, pješačka zona. MyRent nema amenity za ljubimce (X ostaje prazno). Nema View amenityja.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 131,
+  "myrent_id": "27122",
+  "naziv": "Ana",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Ana",
+   "R": "50",
+   "AI": "44.97015699118474",
+   "AJ": "14.755545257813644"
+  },
+  "apartmani_fill": {
+   "P": "50"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Kat nije naveden u opisu. Pogled more (+planine) potvrđen.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 132,
+  "myrent_id": "22862",
+  "naziv": "Anica (Dorčić) A2",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Anica (Dorčić) A2",
+   "P": "450",
+   "R": "400",
+   "AI": "44.971398005405476",
+   "AJ": "14.74870559060368"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "P": "20"
+  },
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "Opis/naslov: 'Studio Anica sa terasom i grilom' (terasa + roštilj), ali amenities nemaju Terasu/Balkon ni Roštilj",
+    "napomena": "T (Terasa_balkon) i AA (Rostilj) nisu predloženi jer amenity nedostaje; provjeriti i dodati amenity u MyRent ili upisati ručno."
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Jedinica je studio (Opisi N=Studio); profile.bedrooms=1 -> predložen N=1, provjeriti treba li za studio 0/1.",
+  "vrsta": "Studio"
+ },
+ {
+  "row": 133,
+  "myrent_id": "24269",
+  "naziv": "Anica (Dorčić) A4",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Anica (Dorčić) A4",
+   "P": "450",
+   "R": "400",
+   "AI": "44.971398005405476",
+   "AJ": "14.74870559060368"
+  },
+  "apartmani_fill": {
+   "P": "70"
+  },
+  "conflicts": [
+   {
+    "field": "Kupaonice",
+    "baza": "2",
+    "myrent": "profile.bathrooms=1 (toilets=1; sobe: Bathroom 1 i Bathroom 2; naslov 'dvije kupoanice')",
+    "napomena": "MyRent je i interno nedosljedan; vjerojatno 1 kupaonica + 1 WC ili 2 kupaonice - provjeriti."
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 134,
+  "myrent_id": "42016",
+  "naziv": "Kukuriku 1",
+  "skipped": "neaktivan u MyRentu",
+  "opisi_fill": {},
+  "apartmani_fill": {},
+  "conflicts": [],
+  "opis_hr_spremljen": false,
+  "notes": "",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 135,
+  "myrent_id": "42017",
+  "naziv": "Kukuriku 2",
+  "skipped": "neaktivan u MyRentu",
+  "opisi_fill": {},
+  "apartmani_fill": {},
+  "conflicts": [],
+  "opis_hr_spremljen": false,
+  "notes": "",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 136,
+  "myrent_id": "42018",
+  "naziv": "Kukuriku 3",
+  "skipped": "neaktivan u MyRentu",
+  "opisi_fill": {},
+  "apartmani_fill": {},
+  "conflicts": [],
+  "opis_hr_spremljen": false,
+  "notes": "",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 137,
+  "myrent_id": "42019",
+  "naziv": "Kukuriku 4",
+  "skipped": "neaktivan u MyRentu",
+  "opisi_fill": {},
+  "apartmani_fill": {},
+  "conflicts": [],
+  "opis_hr_spremljen": false,
+  "notes": "",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 138,
+  "myrent_id": "42020",
+  "naziv": "Kukuriku 5",
+  "skipped": "neaktivan u MyRentu",
+  "opisi_fill": {},
+  "apartmani_fill": {},
+  "conflicts": [],
+  "opis_hr_spremljen": false,
+  "notes": "",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 139,
+  "myrent_id": "22865",
+  "naziv": "Bozo A2",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Bozo A2",
+   "P": "520",
+   "R": "550",
+   "AI": "44.9728409",
+   "AJ": "14.7494944"
+  },
+  "apartmani_fill": {
+   "P": "37"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Naslov potvrđuje prizemlje. X (Kucni_ljubimci) prazan: MyRent nema pet amenity, ali HR opis kaže 'apartman ne prima kućne ljubimce' -> kandidat 'ne' (nije predloženo jer nije amenity). Amenities sadrže generičke stavke (Jacuzzi, Sauna, Vruća kupelj) - vjerojatno okolica, ne apartman.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 140,
+  "myrent_id": "42081",
+  "naziv": "Milan",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Milan",
+   "P": "550",
+   "R": "600",
+   "AI": "44.972878",
+   "AJ": "14.751275"
+  },
+  "apartmani_fill": {
+   "P": "55"
+  },
+  "conflicts": [
+   {
+    "field": "Kapacitet",
+    "baza": "G=4 + H=1 = 5",
+    "myrent": "guests_max=6 (optimal 4)",
+    "napomena": "Opis također kaže 'do šest osoba'; u Apartmani H stoji 'A4 + 1'. Provjeriti stvarni max."
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "W (WiFi) prazan: MyRent nema Wifi amenity, nije predloženo. X prazan: opis kaže ljubimci nisu dozvoljeni, ali nema pet amenityja -> kandidat 'ne'. Kat nije naveden.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 141,
+  "myrent_id": "42022",
+  "naziv": "Cecilia",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Cecilia",
+   "R": "20",
+   "AI": "44.970506",
+   "AJ": "14.758903"
+  },
+  "apartmani_fill": {
+   "P": "47"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Opis potvrđuje 1. kat. U (Parking) prazan: nema parking amenityja, ali opis kaže 'besplatan parking udaljen oko 600 m' (već u AD) - kandidat 'da', nije predloženo.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 142,
+  "myrent_id": "42021",
+  "naziv": "Funtana",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Funtana",
+   "P": "80",
+   "R": "20",
+   "S": "1",
+   "V": "da",
+   "AI": "44.970506",
+   "AJ": "14.758903"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "P": "19"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Studio; profile.bedrooms=1 -> predložen N=1, provjeriti za studio. U (Parking) prazan: nema parking amenityja, opis navodi besplatni parking ~600 m - kandidat 'da', nije predloženo. Opisi_input L je prazan (formula?).",
+  "vrsta": "Studio"
+ },
+ {
+  "row": 143,
+  "myrent_id": "42263",
+  "naziv": "Caramella",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Caramella",
+   "P": "150",
+   "R": "50",
+   "AI": "44.9706058",
+   "AJ": "14.759729"
+  },
+  "apartmani_fill": {
+   "N": "1"
+  },
+  "conflicts": [
+   {
+    "field": "Kapacitet",
+    "baza": "G=2 + H=2 = 4",
+    "myrent": "guests_max=3 (optimal 2)",
+    "napomena": "Opis: 'za dvije osobe uz mogućnost dodatnog ležaja'; Apartmani H 'A2+1' - baza vjerojatno precjenjuje dodatne ležajeve."
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Ljubimci dozvoljeni (uz naknadu) - konzistentno s bazom. Kupaonica niskog stropa 1.80 m.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 144,
+  "myrent_id": "42132",
+  "naziv": "Marin",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Marin",
+   "P": "80",
+   "R": "20",
+   "S": "1",
+   "AI": "44.9703881",
+   "AJ": "14.7586636"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "P": "20"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Studio; profile.bedrooms=1 -> predložen N=1, provjeriti. Baza W='da', ali MyRent nema Wifi amenity ni spomen u opisu - provjeriti. Parking ~1 km od objekta (opis).",
+  "vrsta": "Studio"
+ },
+ {
+  "row": 145,
+  "myrent_id": "42117",
+  "naziv": "Marica",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Marica",
+   "R": "350",
+   "AI": "44.9725078",
+   "AJ": "14.755276"
+  },
+  "apartmani_fill": {},
+  "conflicts": [
+   {
+    "field": "Spavace_sobe",
+    "baza": "1",
+    "myrent": "profile.bedrooms=2 (Bedroom 1: bračni, Bedroom 2: 2 odvojena kreveta)",
+    "napomena": "Opis potvrđuje dvije sobe."
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Kat prazan: MyRent amenity 'Prizemlje' (Accessibility), opis ne navodi kat - kandidat 'prizemlje', nije predloženo. Kuća za odmor.",
+  "vrsta": "Kuća"
+ },
+ {
+  "row": 146,
+  "myrent_id": "42070",
+  "naziv": "Dobrila",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Dobrila",
+   "P": "500",
+   "R": "500",
+   "AI": "44.97254",
+   "AJ": "14.750513"
+  },
+  "apartmani_fill": {
+   "P": "30"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "X prazan: opis kaže 'ne možemo primiti kućne ljubimce', ali nema pet amenityja -> kandidat 'ne'. Kat nije naveden.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 147,
+  "myrent_id": "42248",
+  "naziv": "Ivana A2",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Ivana A2",
+   "P": "500",
+   "R": "500",
+   "S": "1",
+   "AI": "44.9723382",
+   "AJ": "14.750605"
+  },
+  "apartmani_fill": {},
+  "conflicts": [
+   {
+    "field": "Kapacitet",
+    "baza": "G=2 + H=1 = 3",
+    "myrent": "guests_max=4 (optimal 2)",
+    "napomena": "Opis: krevet na izvlačenje u dnevnom boravku; Apartmani L/M = 2/1."
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Pogled vrt potvrđen (Garden view).",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 148,
+  "myrent_id": "42249",
+  "naziv": "Ivana A4",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Ivana A4",
+   "P": "500",
+   "R": "500",
+   "AI": "44.9723382",
+   "AJ": "14.750605"
+  },
+  "apartmani_fill": {},
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Sve provjere konzistentne. Nema View amenityja (O ostaje prazno).",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 149,
+  "myrent_id": "22863",
+  "naziv": "Martina A2",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Martina A2",
+   "P": "520",
+   "R": "550",
+   "AI": "44.972486501450966",
+   "AJ": "14.749805870934047"
+  },
+  "apartmani_fill": {
+   "P": "50"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Nema View amenity grupe (samo Location: Planina, Grad) pa Pogled nije predložen. Nema WiFi amenityja u MyRentu. Nema pets amenityja, ali HR opis kaže 'Martina A2 ne prima kućne ljubimce' (X prazan u bazi; nije predloženo jer amenity ne postoji - kandidat 'ne'). Amenity lista sadrži puno nerelevantnih stavki (jacuzzi, sauna, mini golf...) – vjerojatno kopirani template.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 150,
+  "myrent_id": "42257",
+  "naziv": "Mirjana",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Mirjana",
+   "P": "500",
+   "R": "500",
+   "AI": "44.9724962",
+   "AJ": "14.7498275"
+  },
+  "apartmani_fill": {},
+  "conflicts": [
+   {
+    "field": "Kapacitet+Dodatni_lezajevi",
+    "baza": "4+1=5",
+    "myrent": "guests_max 4",
+    "napomena": "Baza ima 1 dodatni ležaj više od MyRent maksimuma; opis kaže do četiri gosta."
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Nema View amenityja. Nema pets amenityja. Kat 1 u bazi – MyRent nema podatak.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 151,
+  "myrent_id": "22864",
+  "naziv": "Sara A4",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Sara A4",
+   "P": "520",
+   "R": "550",
+   "AI": "44.972486501450966",
+   "AJ": "14.749805870934047"
+  },
+  "apartmani_fill": {
+   "P": "50"
+  },
+  "conflicts": [
+   {
+    "field": "Kapacitet+Dodatni_lezajevi",
+    "baza": "4+2=6",
+    "myrent": "guests_max 5",
+    "napomena": "Opis kaže 4-5 gostiju."
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Nema View amenity grupe (samo Location: Planina, Grad). Amenity lista sadrži nerelevantne template stavke (wellness, trampolin...).",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 152,
+  "myrent_id": "42035",
+  "naziv": "Lily",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Lily",
+   "O": "mjesto",
+   "P": "300",
+   "R": "800",
+   "AI": "44.961207",
+   "AJ": "14.744033"
+  },
+  "apartmani_fill": {
+   "P": "35"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Pogled: amenity 'Pogled na grad' → mjesto. Opis kaže 'u srcu Baške' iako je centar 800 m.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 153,
+  "myrent_id": "42134",
+  "naziv": "Janko 1",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Janko 1",
+   "P": "300",
+   "R": "800",
+   "AI": "44.9617836",
+   "AJ": "14.7430286"
+  },
+  "apartmani_fill": {},
+  "conflicts": [
+   {
+    "field": "Povrsina_m2",
+    "baza": "35",
+    "myrent": "profile.size 40",
+    "napomena": "HR opis kaže 35 m² (slaže se s bazom)."
+   },
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "profile.size 40 vs opis 35 m²",
+    "napomena": "Površina u profilu i opisu se razlikuje."
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Nema View amenityja. Ima punionicu za el. auto (već u AD). Kat prizemlje u bazi – MyRent ne navodi.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 154,
+  "myrent_id": "42135",
+  "naziv": "Janko 2",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Janko 2",
+   "P": "300",
+   "R": "800",
+   "AI": "44.9617836",
+   "AJ": "14.7430286"
+  },
+  "apartmani_fill": {},
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Pogled more potvrđen (View: more, planine, grad). Površina 30 i kapacitet 3 se slažu.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 155,
+  "myrent_id": "42136",
+  "naziv": "Janko 3",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Janko 3",
+   "P": "300",
+   "R": "800",
+   "AI": "44.9617836",
+   "AJ": "14.7430286"
+  },
+  "apartmani_fill": {},
+  "conflicts": [
+   {
+    "field": "Kapacitet+Dodatni_lezajevi",
+    "baza": "2+1=3",
+    "myrent": "guests_max 2",
+    "napomena": "Opis kaže do 3 gosta s pomoćnim ležajem."
+   },
+   {
+    "field": "Povrsina_m2",
+    "baza": "35",
+    "myrent": "profile.size 40",
+    "napomena": "HR opis kaže 35 m²."
+   },
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "guests_max 2 vs opis 'do 3 gosta'; size 40 vs opis 35 m²",
+    "napomena": "Profil i opis se ne slažu."
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Pogled more potvrđen. 2 kupaonice potvrđeno.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 156,
+  "myrent_id": "42116",
+  "naziv": "Angie",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Angie",
+   "AI": "44.9614333",
+   "AJ": "14.743428"
+  },
+  "apartmani_fill": {},
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "P=300, Q=Vela plaža, R=800 već u bazi i slažu se s MyRentom/opisom. Opis potvrđuje 1. kat i 53 m². Nema View amenityja. Naslov kaže 's terasom', amenity samo Balkon (opis: balkon/terasa).",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 157,
+  "myrent_id": "42064",
+  "naziv": "Filomena",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Filomena",
+   "P": "300",
+   "R": "800",
+   "AI": "44.961486",
+   "AJ": "14.743441"
+  },
+  "apartmani_fill": {
+   "P": "40"
+  },
+  "conflicts": [
+   {
+    "field": "Kucni_ljubimci",
+    "baza": "na upit",
+    "myrent": "amenity 'Kućni ljubimci dozvoljeni' + 'Kućni ljubimci prihvaćeni na zahtjev'",
+    "napomena": "MyRent ima oba amenityja; opis kaže dozvoljeni, max 1 ljubimac. Baza 'na upit' se slaže s 'na zahtjev'."
+   },
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "pets: 'dozvoljeni' i 'na zahtjev' istovremeno",
+    "napomena": "Ukloniti jedan od dva pets amenityja."
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "T (Terasa_balkon) prazan u bazi; MyRent nema Balkon/Terasa amenity, ali motto kaže 's terasom' – nije predloženo. Nema View amenityja.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 158,
+  "myrent_id": "42071",
+  "naziv": "Mira",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Mira",
+   "P": "300",
+   "R": "800",
+   "AI": "44.96134",
+   "AJ": "14.743534"
+  },
+  "apartmani_fill": {
+   "P": "45"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Nema View amenityja (naslov opisa kaže pogled na more, baza 'more' – OK). X prazan: nema pets amenityja, ali HR opis kaže 'nije prikladan za kućne ljubimce' (kandidat 'ne'). Parking udaljen 300 m (već u AD).",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 159,
+  "myrent_id": "22661",
+  "naziv": "Dubravka",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Dubravka",
+   "P": "10",
+   "R": "900",
+   "S": "1",
+   "AI": "44.96101364598685",
+   "AJ": "14.746575950282512"
+  },
+  "apartmani_fill": {
+   "P": "25"
+  },
+  "conflicts": [
+   {
+    "field": "Kapacitet+Dodatni_lezajevi",
+    "baza": "2+1=3",
+    "myrent": "guests_max 2",
+    "napomena": "Opis: 2 gosta + treća osoba (dijete) na dodatnom krevetu."
+   },
+   {
+    "field": "Terasa_balkon",
+    "baza": "balkon",
+    "myrent": "amenity Balkon; opis 'prostrana terasa'",
+    "napomena": "Amenity se slaže s bazom, opis spominje terasu."
+   },
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "amenity Balkon vs opis 'prostrana terasa'; guests_max 2 vs opis treća osoba; bedrooms 1 za studio",
+    "napomena": "Profil ima bedrooms=1 iako je tip Studio (opis: dnevni boravak/spavaći prostor) – Spavace_sobe namjerno NIJE predložen."
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Pogled more potvrđen (View: plaža, more, planine). Opis: 'direktno na plaži' – plaža nije imenovana pa Q nije predložen. Apartmani N (Spavace_sobe) ostavljen prazan zbog studija.",
+  "vrsta": "Studio"
+ },
+ {
+  "row": 160,
+  "myrent_id": "22729",
+  "naziv": "Alan",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Alan",
+   "P": "100",
+   "R": "400",
+   "AI": "44.969686385497965",
+   "AJ": "14.749912608594158"
+  },
+  "apartmani_fill": {
+   "P": "40"
+  },
+  "conflicts": [
+   {
+    "field": "Kapacitet+Dodatni_lezajevi",
+    "baza": "3+2=5",
+    "myrent": "guests_max 4",
+    "napomena": "Opis: optimalno 3, maksimalno 4 osobe."
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Nema View amenity grupe (samo Location: Uz plažu, Planina, Grad). Amenity lista sadrži nerelevantne template stavke.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 161,
+  "myrent_id": "42266",
+  "naziv": "Vesna Room",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Vesna Room",
+   "P": "400",
+   "R": "450",
+   "S": "1",
+   "AI": "44.970612",
+   "AJ": "14.747708"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "P": "17"
+  },
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "opis: besplatan Wi-Fi, 350 m od plaže i centra; amenity bez WiFi, distances Beach 400 / City center 450",
+    "napomena": "WiFi amenity nedostaje u MyRentu; udaljenosti u opisu i profilu se razlikuju."
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "W (WiFi) prazan u bazi – nije predložen jer amenity ne postoji, ali opis kaže besplatan Wi-Fi. Soba: N=1 (profile.bedrooms). Pristup kroz zajednički hodnik s domaćinom. MyRent naziv prikazan gostu u opisu: 'Soba Vesna'.",
+  "vrsta": "Soba"
+ },
+ {
+  "row": 162,
+  "myrent_id": "42267",
+  "naziv": "Vesna Room Balcony",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Vesna Room Balcony",
+   "P": "400",
+   "R": "450",
+   "S": "1",
+   "AD": "mini hladnjak, posteljina i ručnici, prijevoz iz/do zračne luke",
+   "AI": "44.970612",
+   "AJ": "14.747708"
+  },
+  "apartmani_fill": {
+   "N": "1",
+   "P": "17"
+  },
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "opis: besplatan Wi-Fi, 350 m od plaže i centra; amenity bez WiFi, distances Beach 400 / City center 450",
+    "napomena": "WiFi amenity nedostaje; udaljenosti se razlikuju."
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "W prazan – nije predložen (nema WiFi amenityja, opis kaže da ima). Pristup kroz zajednički hodnik s domaćinom.",
+  "vrsta": "Soba"
+ },
+ {
+  "row": 163,
+  "myrent_id": "8596",
+  "naziv": "Anton A4 - Groundfloor",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Anton A4 - Groundfloor",
+   "P": "50",
+   "R": "100",
+   "AI": "44.969307",
+   "AJ": "14.750712"
+  },
+  "apartmani_fill": {
+   "P": "55"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Pogled: View Garden + Planinski → planine (slaže se). short_name u opisu: 'Anton A4 Prizemlje'. Opis potvrđuje prizemlje, 2 kupaonice, 4+2 gosta.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 164,
+  "myrent_id": "41687",
+  "naziv": "Luce A2 - 2st Floor Attic",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Luce A2 - 2st Floor Attic",
+   "P": "50",
+   "R": "100",
+   "S": "1",
+   "AI": "44.969307",
+   "AJ": "14.750712"
+  },
+  "apartmani_fill": {},
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Pogled: View Grad + Garden → vrt (slaže se). Opis potvrđuje 2. kat (potkrovlje), 45 m². profile.name ima tipfeler '2st'. Motto spominje 'Anton Apartman'.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 165,
+  "myrent_id": "41686",
+  "naziv": "Mima A4 - Attic",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Mima A4 - Attic",
+   "R": "100",
+   "S": "1",
+   "AI": "44.969307",
+   "AJ": "14.750712"
+  },
+  "apartmani_fill": {
+   "N": "2"
+  },
+  "conflicts": [
+   {
+    "field": "MyRent interno",
+    "baza": "",
+    "myrent": "registration_number 41685 (= ID apartmana Robi)",
+    "napomena": "Vjerojatno kopirano; provjeriti registracijski broj."
+   }
+  ],
+  "opis_hr_spremljen": true,
+  "notes": "Pogled planine potvrđen. Opis potvrđuje 2. kat i 45 m². Dodatni_lezajevi (H/M) prazan; guests_max 4 = Kapacitet 4.",
+  "vrsta": "Apartman"
+ },
+ {
+  "row": 166,
+  "myrent_id": "41685",
+  "naziv": "Robi A4 - 1st Floor",
+  "skipped": null,
+  "opisi_fill": {
+   "M": "Robi A4 - 1st Floor",
+   "R": "100",
+   "S": "2",
+   "AI": "44.969307",
+   "AJ": "14.750712"
+  },
+  "apartmani_fill": {
+   "N": "2"
+  },
+  "conflicts": [],
+  "opis_hr_spremljen": true,
+  "notes": "Pogled planine potvrđen. Opis potvrđuje 1. kat i 60 m². Apartmani E (Vlasnik_sifra) = '004' a ID_baza je '008-01' – provjeriti (nije MyRent podatak).",
+  "vrsta": "Apartman"
+ }
+]
